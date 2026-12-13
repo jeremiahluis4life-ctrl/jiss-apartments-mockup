@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jiss Apartments &amp; Hotel · Radio Estate, Port Harcourt</title>
+<meta name="description" content="Hotel comfort, apartment space. Eight room types from ₦45,000 a night with breakfast, a poolside bar, 24/7 power and airport pickup in Radio Estate, Port Harcourt.">
+<meta name="theme-color" content="#0f0e0c">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=gambetta@500,600&f[]=general-sans@400,500,600&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=gambetta@500,600&f[]=general-sans@400,500,600&display=swap"></noscript>
+<style>
+:root{
+  --ink:#0f0e0c; --ink-2:#1b1915; --ivory:#f6f2ea; --paper:#fbf9f5; --stone:#6f6a61; --line:rgba(15,14,12,.1);
+  --gold:#c9a14a; --gold-2:#e2c37a; --water:#2f86c9;
+  --serif:"Gambetta",Georgia,serif; --sans:"General Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --t1:clamp(2.3rem,4.6vw,4rem); --t2:clamp(1.7rem,3vw,2.6rem); --t3:1rem; --t4:.8125rem;
+  --r:22px; --pad:clamp(1.25rem,4vw,3.5rem); --gap:clamp(4.5rem,10vw,8.5rem);
+  --spring:cubic-bezier(.34,1.56,.64,1); --ease:cubic-bezier(.22,1,.36,1);
+}
+*{box-sizing:border-box;margin:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{font:400 var(--t3)/1.6 var(--sans);color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:8px}
+h1,h2{font-family:var(--serif);font-weight:600;letter-spacing:-.02em;line-height:1.04}
+h1{font-size:var(--t1)} h2{font-size:var(--t2)}
+.small{font-size:var(--t4);letter-spacing:.01em}
+.muted{color:var(--stone)}
+.wrap{width:min(1240px,100%);margin-inline:auto;padding-inline:var(--pad)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+section{scroll-margin-top:80px}
+
+/* ---------- header ---------- */
+.hdr{position:fixed;inset:0 0 auto;z-index:40;transition:background .4s var(--ease),box-shadow .4s,padding .4s var(--ease);padding:18px 0}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.hdr.scrolled{background:rgba(15,14,12,.84);backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);box-shadow:0 1px 0 rgba(255,255,255,.08);padding:10px 0}
+.brand{display:flex;align-items:center;gap:.65rem;color:#fff}
+.brand svg{width:34px;height:38px;flex:none}
+.brand b{font:600 var(--t3)/1 var(--serif);letter-spacing:.01em}
+.brand span{display:block;font-size:var(--t4);letter-spacing:.16em;text-transform:uppercase;opacity:.7;margin-top:3px}
+.nav{display:flex;align-items:center;gap:2rem;color:#fff}
+.nav a.l{position:relative;font-size:var(--t3);opacity:.86;transition:opacity .2s}
+.nav a.l::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1px;background:var(--gold-2);transform:scaleX(0);transform-origin:right;transition:transform .35s var(--ease)}
+@media(hover:hover){.nav a.l:hover{opacity:1}.nav a.l:hover::after{transform:scaleX(1);transform-origin:left}}
+.menu-btn{display:none;width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);color:#fff;place-items:center}
+.menu-btn i{display:block;width:18px;height:1.5px;background:currentColor;box-shadow:0 -5px 0 currentColor,0 5px 0 currentColor}
+
+/* ---------- dock button ---------- */
+.btn{--bg:var(--gold);--fg:var(--ink);position:relative;display:inline-flex;align-items:center;gap:.9rem;height:54px;padding:0 7px 0 1.5rem;border-radius:999px;background:var(--bg);color:var(--fg);font-weight:500;font-size:var(--t3);white-space:nowrap;transition:transform .25s var(--spring),box-shadow .3s;isolation:isolate}
+.btn .dock{position:relative;width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;flex:none;transition:transform .45s var(--ease)}
+.btn .dock svg{width:16px;height:16px}
+.btn::before{content:"";position:absolute;inset:0;border-radius:inherit;background:var(--ink);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease);z-index:-1;opacity:.08}
+@media(hover:hover){.btn:hover::before{transform:scaleX(1);transform-origin:left}.btn:hover .dock{transform:translateX(3px) rotate(-45deg)}.btn:hover{box-shadow:0 12px 24px -14px rgba(15,14,12,.55)}}
+.btn:active{transform:scale(.96)}
+.btn.sm{height:44px;font-size:var(--t3);padding-left:1.1rem}.btn.sm .dock{width:32px;height:32px}
+.btn.dark{--bg:var(--ink);--fg:#fff}.btn.dark .dock{background:var(--gold);color:var(--ink)}
+.btn.wa .dock{background:#1f9d55;color:#fff}
+.link{display:inline-flex;gap:.4rem;align-items:center;font-weight:500;border-bottom:1px solid currentColor;padding-bottom:2px}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100svh;color:#fff;background:#0f0e0c;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end}
+.poster,#water{position:absolute;inset:0;width:100%;height:100%}
+.poster{background:radial-gradient(60% 50% at 62% 46%,#3b9bd8 0 34%,#1d5e93 52%,transparent 64%),linear-gradient(160deg,#c9b294,#8f7559 60%,#3a2f25)}
+#water{opacity:0;transition:opacity 1.1s var(--ease),filter 1.1s var(--ease);filter:blur(14px);touch-action:pan-y;cursor:crosshair}
+#water.on{opacity:1;filter:blur(0)}
+.scrim{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(10,9,8,.72) 0%,rgba(10,9,8,.35) 38%,transparent 62%),linear-gradient(0deg,rgba(10,9,8,.78) 0%,rgba(10,9,8,.2) 34%,transparent 52%),linear-gradient(180deg,rgba(10,9,8,.5),transparent 20%)}
+.hero-in{position:relative;z-index:2;padding-top:120px;padding-bottom:clamp(1.25rem,3vw,2rem);pointer-events:none}
+.hero-in > *{pointer-events:auto}
+.hero h1{max-width:11ch;text-wrap:balance}
+.hero h1 em{font-style:normal;color:var(--gold-2)}
+.hero p.lede{max-width:40ch;margin-top:1.1rem;color:rgba(255,255,255,.82)}
+.rating{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.25rem;font-size:var(--t4);color:rgba(255,255,255,.85)}
+.rating b{color:var(--gold-2);font-weight:600}
+.pool-ctl{position:absolute;right:var(--pad);top:clamp(96px,14vh,140px);z-index:3;display:flex;flex-direction:column;align-items:flex-end;gap:.6rem}
+.seg{display:flex;padding:4px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);position:relative}
+.seg button{position:relative;z-index:1;height:38px;padding:0 1rem;border-radius:999px;font-size:var(--t4);font-weight:500;color:rgba(255,255,255,.8);transition:color .3s}
+.seg button[aria-pressed=true]{color:var(--ink)}
+.seg .pill{position:absolute;top:4px;bottom:4px;left:4px;border-radius:999px;background:#fff;transition:transform .45s var(--spring),width .45s var(--spring)}
+.hint{font-size:var(--t4);color:rgba(255,255,255,.72);display:flex;align-items:center;gap:.45rem;transition:opacity .6s}
+.no3d .pool-ctl{display:none}
+.hint i{width:8px;height:8px;border-radius:50%;background:var(--gold-2)}
+
+/* ---------- booking bar ---------- */
+.book{margin-top:clamp(1.75rem,4vw,2.75rem);display:grid;grid-template-columns:1.35fr 1.35fr .8fr auto;gap:6px;padding:6px;border-radius:28px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);backdrop-filter:blur(22px) saturate(1.5);-webkit-backdrop-filter:blur(22px) saturate(1.5);box-shadow:0 30px 60px -30px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.18);max-width:980px}
+.field{position:relative}
+.fbtn{width:100%;height:64px;border-radius:22px;padding:0 1.1rem;text-align:left;display:flex;flex-direction:column;justify-content:center;transition:background .25s;color:#fff}
+.fbtn small{font-size:var(--t4);letter-spacing:.12em;text-transform:uppercase;opacity:.65}
+.fbtn span{font-size:var(--t3);font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(hover:hover){.fbtn:hover{background:rgba(255,255,255,.1)}}
+.fbtn[aria-expanded=true]{background:rgba(255,255,255,.16)}
+.field.err .fbtn{animation:shake .4s;background:rgba(220,80,60,.22)}
+@keyframes shake{25%{transform:translateX(-5px)}50%{transform:translateX(4px)}75%{transform:translateX(-2px)}}
+.guests{display:flex;align-items:center;justify-content:space-between;height:64px;border-radius:22px;padding:0 .5rem 0 1.1rem}
+.guests .lbl small{display:block;font-size:var(--t4);letter-spacing:.12em;text-transform:uppercase;opacity:.65}
+.guests .lbl span{font-weight:500}
+.step{display:flex;gap:4px}
+.step button{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.14);display:grid;place-items:center;transition:transform .2s var(--spring),background .2s}
+.step button:active{transform:scale(.88)}
+.step button:disabled{opacity:.35;cursor:default}
+.book .go{display:flex;align-items:center;gap:.9rem;padding-left:.5rem}
+.book .btn{height:64px;border-radius:22px;padding-left:1.4rem}
+.book .btn .dock{width:50px;height:50px;border-radius:17px}
+.summary{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:.25rem 1rem;padding:.4rem 1.1rem .5rem;font-size:var(--t4);color:rgba(255,255,255,.78)}
+.summary b{color:#fff;font-weight:600}
+.pop{position:absolute;left:0;bottom:calc(100% + 12px);z-index:20;min-width:100%;border-radius:22px;background:rgba(24,22,19,.95);backdrop-filter:blur(26px) saturate(1.4);-webkit-backdrop-filter:blur(26px) saturate(1.4);border:1px solid rgba(255,255,255,.14);box-shadow:0 30px 70px -20px rgba(0,0,0,.7);color:#fff;padding:8px;opacity:0;transform:translateY(8px) scale(.97);transform-origin:bottom left;pointer-events:none;visibility:hidden;transition:opacity .22s,transform .32s var(--spring),visibility 0s .32s}
+.pop{scroll-margin:84px 0 12px}
+.pop.open{opacity:1;transform:none;pointer-events:auto;visibility:visible;transition-delay:0s}
+.cal{width:min(330px,86vw);padding:.5rem}
+.cal-h{display:flex;align-items:center;justify-content:space-between;padding:.25rem .25rem .75rem}
+.cal-h b{font-family:var(--serif);font-weight:600;font-size:var(--t3)}
+.cal-h button{width:38px;height:38px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center}
+.cal-h button:disabled{opacity:.3}
+.cal-g{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center}
+.cal-g .dw{font-size:var(--t4);opacity:.5;padding:.3rem 0}
+.cal-g button{height:40px;border-radius:12px;font-size:var(--t4);transition:background .15s,transform .2s var(--spring)}
+.cal-g button:disabled{opacity:.25;cursor:default}
+.cal-g button.in{background:rgba(201,161,74,.2);border-radius:4px}
+.cal-g button.ci,.cal-g button.co{background:var(--gold);color:var(--ink);font-weight:600}
+@media(hover:hover){.cal-g button:not(:disabled):hover{background:rgba(255,255,255,.14)}}
+.cal-g button:active{transform:scale(.9)}
+.cal-f{display:flex;justify-content:space-between;align-items:center;padding:.6rem .35rem .2rem;font-size:var(--t4);opacity:.8}
+.cal-f button{color:var(--gold-2);font-weight:500}
+
+/* ---------- sections ---------- */
+.sec{padding-block:var(--gap)}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap;margin-bottom:clamp(2rem,4vw,3rem)}
+.head p{max-width:42ch}
+.dark{background:var(--ink);color:var(--ivory)}
+.dark .muted{color:rgba(246,242,234,.62)}
+
+/* rooms carousel */
+.rail-ctl{display:flex;gap:8px}
+.rnd{width:52px;height:52px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;transition:transform .25s var(--spring),background .2s}
+.rnd:active{transform:scale(.9)}
+@media(hover:hover){.rnd:hover{background:var(--ink);color:#fff}}
+.rnd:disabled{opacity:.3;pointer-events:none}
+.rail{display:flex;gap:clamp(12px,1.6vw,20px);overflow-x:auto;scroll-snap-type:x mandatory;--in:max(var(--pad),calc((100vw - 1240px)/2 + var(--pad)));scroll-padding-inline:var(--in);padding:6px var(--in) 24px;scrollbar-width:none;cursor:grab;overscroll-behavior-x:contain}
+.rail::-webkit-scrollbar{display:none}
+.rail.drag{cursor:grabbing;scroll-snap-type:none}
+.rail.drag *{pointer-events:none}
+.room{flex:0 0 clamp(270px,27vw,340px);scroll-snap-align:start;border-radius:var(--r);background:#fff;box-shadow:0 1px 0 var(--line),0 20px 40px -32px rgba(15,14,12,.35);overflow:hidden;display:flex;flex-direction:column;transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
+@media(hover:hover){.room:hover{transform:translateY(-6px);box-shadow:0 1px 0 var(--line),0 30px 50px -30px rgba(15,14,12,.45)}.room:hover img{transform:scale(1.05)}}
+.room figure{cursor:zoom-in;aspect-ratio:4/3.2;overflow:hidden;position:relative;background:#e9e3d8}
+.room img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
+.tag{position:absolute;top:12px;left:12px;padding:.3rem .7rem;border-radius:999px;background:rgba(15,14,12,.6);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;font-size:var(--t4);font-weight:500}
+.room .b{padding:1.1rem 1.2rem 1.25rem;display:flex;flex-direction:column;gap:.35rem;flex:1}
+.room h3{font:600 var(--t3)/1.25 var(--serif)}
+.room .meta{font-size:var(--t4);color:var(--stone)}
+.room .row{display:flex;align-items:center;justify-content:space-between;gap:.75rem;margin-top:auto;padding-top:.9rem}
+.price{font-weight:600}
+.price small{font-weight:400;color:var(--stone);font-size:var(--t4)}
+.note-line{margin-top:1.25rem;display:flex;flex-wrap:wrap;gap:.5rem 1.75rem;font-size:var(--t4);color:var(--stone)}
+.note-line span{display:inline-flex;align-items:center;gap:.45rem}
+.note-line span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--gold)}
+
+/* bento */
+.bento{display:grid;grid-template-columns:repeat(12,1fr);grid-auto-rows:clamp(130px,15vw,200px);gap:clamp(10px,1.2vw,16px)}
+.tile{position:relative;border-radius:var(--r);overflow:hidden;background:var(--ink-2);isolation:isolate}
+.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+@media(hover:hover){.tile:hover img{transform:scale(1.04)}}
+.tile .cap{position:absolute;left:0;right:0;bottom:0;padding:1rem 1.15rem;background:linear-gradient(0deg,rgba(10,9,8,.75),transparent);color:#fff;font-weight:500}
+.tile.t{display:flex;flex-direction:column;justify-content:space-between;padding:1.25rem;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08)}
+.tile.t b{font:600 var(--t2)/1 var(--serif);color:var(--gold-2)}
+.tile.t p{font-size:var(--t4);color:rgba(246,242,234,.7)}
+.a1{grid-column:span 7;grid-row:span 3}.a2{grid-column:span 5;grid-row:span 2}.a3{grid-column:span 2}.a4{grid-column:span 3}
+.a5{grid-column:span 4;grid-row:span 2}.a6{grid-column:span 4;grid-row:span 2}.a7{grid-column:span 4;grid-row:span 2}
+
+/* shuttle */
+.shuttle{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(2rem,6vw,6rem);align-items:center}
+.steps{list-style:none;padding:0;margin:2rem 0 2.25rem;display:grid;gap:1.4rem;counter-reset:s}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:1rem;align-items:start;counter-increment:s}
+.steps li::before{content:counter(s);width:44px;height:44px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;font:600 var(--t3) var(--serif);color:var(--gold)}
+.steps b{display:block;font-weight:500}
+.steps p{font-size:var(--t4);color:var(--stone)}
+.route{position:relative;border-radius:28px;background:#f0ebe1;aspect-ratio:1/1.02;overflow:hidden}
+.route svg{width:100%;height:100%}
+.route .road{fill:none;stroke:#fff;stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
+.route .mnr,.route .mjr{fill:none;stroke:#ddd5c6;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.route .mjr{stroke:#d2c8b6;stroke-width:4}
+.route .rn{font-size:11px;font-style:italic;fill:#9b917f}
+.route .osm{position:absolute;right:14px;bottom:10px;font-size:10px;color:#a59c8c}
+.route .path{fill:none;stroke:var(--ink);stroke-width:3.5;stroke-linejoin:round;stroke-linecap:round;stroke-dasharray:var(--len);stroke-dashoffset:var(--off,var(--len))}
+.route text{font:500 13px var(--sans);fill:var(--stone)}
+.route .big{font:600 15px var(--sans);fill:var(--ink)}
+.car{transition:opacity .4s}
+.car .pl{fill:var(--ink);stroke:#fff;stroke-width:1.6;stroke-linejoin:round}.car .pl-sh{fill:#0f0e0c;opacity:.18}
+
+/* reviews */
+.quote{border-radius:32px;background:var(--ink);color:var(--ivory);padding:clamp(1.75rem,5vw,4rem);display:grid;grid-template-columns:auto 1fr;gap:clamp(2rem,6vw,5rem);align-items:center;position:relative;overflow:hidden}
+.quote::after{content:"";position:absolute;right:-120px;top:-120px;width:340px;height:340px;border-radius:50%;background:radial-gradient(circle,rgba(201,161,74,.28),transparent 65%)}
+.score b{display:block;font:600 var(--t1)/1 var(--serif);color:var(--gold-2)}
+.stars{letter-spacing:.2em;color:var(--gold-2);margin:.5rem 0 .25rem}
+.slides{display:grid}
+.slide{grid-area:1/1;opacity:0;transform:translateY(10px);transition:opacity .6s var(--ease),transform .6s var(--ease);pointer-events:none}
+.slide.on{opacity:1;transform:none;pointer-events:auto}
+.slide p.said{font:500 var(--t2)/1.15 var(--serif);max-width:24ch}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1.25rem}
+.chips span{padding:.35rem .8rem;border-radius:999px;border:1px solid rgba(255,255,255,.16);font-size:var(--t4);color:rgba(246,242,234,.82)}
+.who{margin-top:1rem;font-size:var(--t4);color:rgba(246,242,234,.6)}
+.dots{display:flex;gap:8px;margin-top:1.75rem;position:relative;z-index:1}
+.dots button{width:44px;height:44px;display:grid;place-items:center}
+.dots button i{width:28px;height:3px;border-radius:3px;background:rgba(255,255,255,.22);overflow:hidden;position:relative}
+.dots button i::after{content:"";position:absolute;inset:0;background:var(--gold-2);transform:scaleX(0);transform-origin:left}
+.dots button[aria-current=true] i::after{animation:fill 7s linear forwards}
+.quote.paused .dots button[aria-current=true] i::after{animation-play-state:paused}
+@keyframes fill{to{transform:scaleX(1)}}
+
+/* location + policies */
+.loc{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:start}
+.map{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/3;background:#e8e2d6}
+.map img{width:100%;height:100%;object-fit:cover}
+.map .ov{position:absolute;inset:auto 14px 14px 14px;display:flex;justify-content:space-between;align-items:center;gap:.75rem;padding:10px 10px 10px 18px;border-radius:18px;background:rgba(255,255,255,.75);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.6)}
+.map iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.addr{margin-top:1.5rem;display:grid;gap:1.1rem}
+.addr dt{font-size:var(--t4);color:var(--stone)}
+.addr dd{font-weight:500}
+.acc{border-top:1px solid var(--line)}
+.acc-i{border-bottom:1px solid var(--line)}
+.acc-i button{width:100%;display:grid;grid-template-columns:2.25rem 1fr 24px;align-items:center;gap:.5rem;text-align:left;padding:1.15rem 0;font-weight:500}
+.acc-i button .n{font:600 var(--t4) var(--serif);color:var(--gold)}
+.acc-i button .x{width:24px;height:24px;position:relative}
+.acc-i button .x::before,.acc-i button .x::after{content:"";position:absolute;left:5px;right:5px;top:11px;height:1.5px;background:currentColor;transition:transform .35s var(--ease)}
+.acc-i button .x::after{transform:rotate(90deg)}
+.acc-i button[aria-expanded=true] .x::after{transform:rotate(0)}
+.acc-p{display:grid;grid-template-rows:0fr;transition:grid-template-rows .4s var(--ease)}
+.acc-p > div{overflow:hidden}
+.acc-p p{padding:0 0 1.2rem 2.75rem;color:var(--stone);max-width:52ch}
+.acc-i.open .acc-p{grid-template-rows:1fr}
+
+/* footer */
+.foot{position:relative;color:#fff;overflow:hidden;background:var(--ink)}
+.foot .bg{position:absolute;inset:0;background:center 60%/cover;opacity:0;transform:scale(1.08);transition:opacity 1.2s var(--ease),transform 1.6s var(--ease)}
+.foot.seen .bg{opacity:.38;transform:none;background-image:url(img/exterior.webp)}
+.foot::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,var(--ink) 0%,rgba(15,14,12,.55) 40%,rgba(15,14,12,.92) 100%);z-index:1}
+.foot .wrap{position:relative;z-index:2;padding-block:clamp(4rem,10vw,7rem) 2rem}
+.foot h2{max-width:14ch}
+.foot .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:2rem}
+.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-top:clamp(3.5rem,8vw,6rem);padding-top:2rem;border-top:1px solid rgba(255,255,255,.14);font-size:var(--t4)}
+.fgrid h3{font:500 var(--t4) var(--sans);color:rgba(255,255,255,.55);margin-bottom:.8rem}
+.fgrid a,.fgrid p{display:block;color:rgba(255,255,255,.85);line-height:2}
+@media(hover:hover){.fgrid a:hover{color:var(--gold-2)}}
+.legal{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-top:3rem;font-size:var(--t4);color:rgba(255,255,255,.5)}
+
+/* floating whatsapp */
+.fab{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:35;width:60px;height:60px;border-radius:50%;background:#1f9d55;color:#fff;display:grid;place-items:center;box-shadow:0 12px 26px -12px rgba(15,14,12,.5);transform:scale(0);transition:transform .5s var(--spring)}
+.fab.show{transform:scale(1)}
+.fab:active{transform:scale(.92)}
+.fab svg{width:28px;height:28px}
+
+/* toast */
+.toasts{position:fixed;left:50%;bottom:max(20px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:60;display:grid;gap:8px;pointer-events:none;width:min(420px,calc(100% - 32px))}
+.toast{display:flex;gap:.75rem;align-items:center;padding:.85rem 1.1rem;border-radius:18px;background:rgba(24,22,19,.88);color:#fff;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);border:1px solid rgba(255,255,255,.12);box-shadow:0 20px 40px -20px rgba(0,0,0,.6);font-size:var(--t3);animation:tin .45s var(--spring)}
+.toast i{width:22px;height:22px;border-radius:50%;background:var(--gold);flex:none;display:grid;place-items:center;color:var(--ink);font-style:normal;font-size:var(--t4);font-weight:700}
+.toast.out{animation:tout .3s var(--ease) forwards}
+@keyframes tin{from{opacity:0;transform:translateY(14px) scale(.96)}}
+@keyframes tout{to{opacity:0;transform:translateY(8px) scale(.97)}}
+
+/* drawer */
+.drawer{position:fixed;inset:0;z-index:50;pointer-events:none}
+.drawer .sh{position:absolute;inset:0;background:rgba(10,9,8,.45);opacity:0;transition:opacity .4s}
+.drawer .pn{position:absolute;top:10px;right:10px;bottom:10px;width:min(420px,calc(100% - 20px));border-radius:28px;background:var(--ink);color:var(--ivory);padding:1.5rem 1.75rem 2rem;display:flex;flex-direction:column;clip-path:circle(0 at calc(100% - 38px) 38px);transition:clip-path .6s var(--ease)}
+.drawer.open{pointer-events:auto}.drawer.open .sh{opacity:1}
+.drawer.open .pn{clip-path:circle(150% at calc(100% - 38px) 38px)}
+.drawer .close{align-self:flex-end;width:52px;height:52px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;font-size:1.4rem}
+.drawer nav{display:grid;gap:.25rem;margin-top:2rem}
+.drawer nav a{font:500 var(--t2)/1.3 var(--serif);opacity:0;transform:translateX(24px);transition:opacity .4s,transform .5s var(--ease),color .2s}
+.drawer.open nav a{opacity:1;transform:none}
+.drawer.open nav a:nth-child(2){transition-delay:.05s}.drawer.open nav a:nth-child(3){transition-delay:.1s}.drawer.open nav a:nth-child(4){transition-delay:.15s}
+.drawer .dimg{margin-top:auto;border-radius:18px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.drawer .dfoot{margin-top:1.25rem;display:grid;gap:1rem;font-size:var(--t4);color:rgba(246,242,234,.7)}
+
+/* room viewer */
+.fbtn.has-img{padding-right:66px}
+.fbtn .thumb{position:absolute;right:10px;top:50%;width:46px;height:46px;margin-top:-23px;border-radius:13px;object-fit:cover;box-shadow:0 0 0 1px rgba(255,255,255,.25)}
+.viewer{position:fixed;inset:0;z-index:55;pointer-events:none}
+.viewer .v-sh{position:absolute;inset:0;background:rgba(10,9,8,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);opacity:0;transition:opacity .4s}
+.v-pn{position:absolute;inset:clamp(12px,3vw,36px);margin:auto;max-width:1200px;max-height:820px;border-radius:30px;overflow:hidden;background:var(--ink);color:#fff;opacity:0;transform:scale(.96) translateY(14px);transition:opacity .3s,transform .55s var(--spring);box-shadow:0 40px 90px -30px rgba(0,0,0,.8)}
+.viewer.open{pointer-events:auto}.viewer.open .v-sh,.viewer.open .v-pn{opacity:1;transform:none}
+.v-track{position:absolute;inset:0;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior:contain;cursor:grab}
+.v-track::-webkit-scrollbar{display:none}
+.v-track.drag{scroll-snap-type:none;cursor:grabbing}
+.v-slide{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;position:relative;overflow:hidden;margin:0}
+.v-slide img{width:100%;height:100%;object-fit:cover;user-select:none;-webkit-user-drag:none}
+.v-slide::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(10,9,8,.92) 0%,rgba(10,9,8,.45) 30%,transparent 55%),linear-gradient(180deg,rgba(10,9,8,.5),transparent 18%);pointer-events:none}
+.v-top{position:absolute;left:0;right:0;top:0;display:flex;justify-content:space-between;align-items:center;padding:clamp(14px,2.4vw,26px);pointer-events:none}
+.v-top>*{pointer-events:auto}
+.v-count{font-size:var(--t4);letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.8);padding:.45rem .9rem;border-radius:999px;background:rgba(255,255,255,.12);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.v-x,.v-nav{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:#fff;transition:transform .25s var(--spring),background .2s}
+.v-x:active,.v-nav:active{transform:scale(.9)}
+@media(hover:hover){.v-x:hover,.v-nav:hover{background:rgba(255,255,255,.26)}}
+.v-x svg,.v-nav svg{width:18px;height:18px}
+.v-nav{position:absolute;top:42%;z-index:2}.v-nav.prev{left:clamp(14px,2.4vw,26px)}.v-nav.next{right:clamp(14px,2.4vw,26px)}
+.v-nav.prev svg{transform:rotate(180deg)}
+.v-nav:disabled{opacity:0;pointer-events:none}
+.v-info{position:absolute;left:0;right:0;bottom:0;padding:clamp(1.1rem,3vw,2.25rem);display:grid;grid-template-columns:1fr auto;gap:1rem 2rem;align-items:end;pointer-events:none}
+.v-info>*{pointer-events:auto}
+.v-info h3{font:600 var(--t2)/1.05 var(--serif);letter-spacing:-.02em}
+.v-info p{color:rgba(255,255,255,.75);margin-top:.5rem;font-size:var(--t3)}
+.v-tag{display:inline-block;margin-bottom:.6rem;font-size:var(--t4);color:var(--ink);background:var(--gold-2);padding:.2rem .65rem;border-radius:999px;font-weight:500}
+.v-tag[hidden]{display:none}
+.v-buy{display:flex;align-items:center;gap:1.25rem}
+.v-buy .price{font-size:var(--t3);min-width:0}.v-buy .price b{display:block;font:600 var(--t2)/1 var(--serif);color:var(--gold-2)}
+.v-buy .price small{display:block;font-size:var(--t4);color:rgba(255,255,255,.6);margin-top:.3rem}
+.v-thumbs{grid-column:1/-1;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:3px}
+.v-thumbs::-webkit-scrollbar{display:none}
+.v-thumbs button{flex:none;width:68px;height:50px;border-radius:11px;overflow:hidden;opacity:.5;transition:opacity .2s,transform .25s var(--spring),box-shadow .2s}
+.v-thumbs button img{width:100%;height:100%;object-fit:cover}
+.v-thumbs button[aria-current=true]{opacity:1;box-shadow:0 0 0 2px var(--gold-2)}
+@media(hover:hover){.v-thumbs button:hover{opacity:.9;transform:translateY(-2px)}}
+@media (max-width:760px){
+  .v-pn{inset:0;border-radius:0;max-height:none}
+  .v-info{grid-template-columns:minmax(0,1fr);padding-bottom:max(1.1rem,env(safe-area-inset-bottom))}
+  .v-buy{justify-content:space-between;gap:.75rem}
+  .v-buy .btn{padding-left:1.1rem;gap:.6rem}
+  .v-nav{display:none}
+}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.rv.in{opacity:1;transform:none}
+
+/* responsive */
+@media (max-width:980px){
+  .book{grid-template-columns:1fr 1fr;}
+  .book .go{grid-column:1/-1;padding:0}
+  .book .btn{width:100%;justify-content:space-between}
+  .shuttle,.loc{grid-template-columns:1fr}
+  .bento{grid-template-columns:repeat(6,1fr)}
+  .a1{grid-column:span 6;grid-row:span 2}.a2{grid-column:span 6;grid-row:span 2}.a3,.a4{grid-column:span 3}.a5,.a6,.a7{grid-column:span 3;grid-row:span 2}
+  .a7{grid-column:span 6}
+  .fgrid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .nav a.l,.nav .btn{display:none}.menu-btn{display:grid}
+  .scrim{background:linear-gradient(0deg,rgba(10,9,8,.9) 0%,rgba(10,9,8,.55) 45%,transparent 70%),linear-gradient(180deg,rgba(10,9,8,.55),transparent 22%)}
+  .hero-in{padding-top:46vh}
+  .pool-ctl{top:90px}
+  .book{grid-template-columns:1fr;border-radius:24px}
+  .guests{height:56px}.fbtn{height:56px}
+  .quote{grid-template-columns:1fr}
+  .field{position:static}.book{position:relative}
+  .pop{left:0;right:0;bottom:calc(100% + 10px);min-width:0;transform-origin:bottom center}
+  .cal{width:100%}
+  .cal-g button{height:44px}
+  .toasts{bottom:calc(max(16px,env(safe-area-inset-bottom)) + 72px)}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a href="#top" class="brand" aria-label="Jiss Apartments &amp; Hotel, home">
+      <svg viewBox="0 0 34 38" aria-hidden="true"><path d="M2 2h30v19c0 8-7 13-15 15C9 34 2 29 2 21z" fill="#111" stroke="#c9a14a" stroke-width="2.4"/><path d="M17 9 25.5 27h-4.2L17 17.6 12.7 27H8.5z" fill="#fff"/><path d="M14.6 23h4.8l1 2.3h-6.8z" fill="#c9a14a"/></svg>
+      <div><b>Jiss</b><span>Apartments &amp; Hotel</span></div>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a class="l" href="#rooms">Rooms</a>
+      <a class="l" href="#pool">Pool</a>
+      <a class="l" href="#shuttle">Airport pickup</a>
+      <a class="l" href="#visit">Location</a>
+      <a class="btn sm" href="#top" data-focus-book>Book a stay<span class="dock"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><i></i></button>
+    </nav>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true" inert>
+  <div class="sh" data-close></div>
+  <div class="pn" role="dialog" aria-modal="true" aria-label="Menu">
+    <button class="close" data-close aria-label="Close menu">&times;</button>
+    <nav aria-label="Mobile">
+      <a href="#rooms" data-close>Rooms</a>
+      <a href="#pool" data-close>The pool</a>
+      <a href="#shuttle" data-close>Airport pickup</a>
+      <a href="#visit" data-close>Location</a>
+    </nav>
+    <img class="dimg" src="img/pool.webp" width="800" height="600" loading="lazy" decoding="async" alt="The Jiss pool">
+    <div class="dfoot">
+      <a class="btn wa" href="https://wa.me/2349167630305" target="_blank" rel="noopener">Chat on WhatsApp<span class="dock"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+      <p>0916 763 0305 · 0904 310 1968<br>jissapartment@gmail.com</p>
+    </div>
+  </div>
+</div>
+
+<div class="viewer" id="viewer" aria-hidden="true" inert>
+  <div class="v-sh" data-vclose></div>
+  <div class="v-pn" role="dialog" aria-modal="true" aria-labelledby="vTitle">
+    <div class="v-track" id="vTrack" aria-roledescription="carousel" aria-label="Rooms, swipe to browse"></div>
+    <div class="v-top"><span class="v-count" id="vCount" aria-live="polite">1 / 8</span><button class="v-x" type="button" data-vclose aria-label="Close room viewer"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 3l10 10M13 3 3 13"/></svg></button></div>
+    <button class="v-nav prev" type="button" id="vPrev" aria-label="Previous room"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+    <button class="v-nav next" type="button" id="vNext" aria-label="Next room"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+    <div class="v-info">
+      <div><span class="v-tag" id="vTag" hidden></span><h3 id="vTitle">Deluxe Room</h3><p id="vMeta"></p></div>
+      <div class="v-buy"><p class="price" id="vPrice"></p><button class="btn" type="button" id="vPick">Choose this room<span class="dock"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></button></div>
+      <div class="v-thumbs" id="vThumbs" aria-label="All rooms"></div>
+    </div>
+  </div>
+</div>
+
+<main id="top">
+<section class="hero" aria-label="Welcome">
+  <div class="poster" aria-hidden="true"></div>
+  <canvas id="water" aria-label="Interactive 3D view of the Jiss pool. Move or tap to make ripples." role="img"></canvas>
+  <div class="scrim"></div>
+
+  <div class="pool-ctl">
+    <div class="seg" role="group" aria-label="Pool lighting">
+      <span class="pill" aria-hidden="true"></span>
+      <button type="button" aria-pressed="true" data-mode="0">Day</button>
+      <button type="button" aria-pressed="false" data-mode="1">Evening</button>
+    </div>
+    <p class="hint" id="hint"><i></i>Touch the water</p>
+  </div>
+
+  <div class="wrap hero-in">
+    <h1>Hotel comfort, <em>apartment</em> space.</h1>
+    <p class="lede">A poolside stay in Radio Estate, Port Harcourt. Breakfast with every room, power that never drops, and a driver at the airport when you land.</p>
+    <p class="rating"><b>★ 4.6</b> on Google from 16 guest reviews</p>
+
+    <form class="book" id="book" onsubmit="return false" aria-label="Plan your stay">
+      <div class="field" id="fRoom">
+        <button type="button" class="fbtn" id="roomBtn" aria-haspopup="dialog" aria-expanded="false" aria-controls="viewer"><small>Room</small><span id="roomVal">Choose a room</span></button>
+      </div>
+      <div class="field" id="fDates">
+        <button type="button" class="fbtn" id="dateBtn" aria-haspopup="dialog" aria-expanded="false" aria-controls="calPop"><small>Check-in → Check-out</small><span id="dateVal">Add dates</span></button>
+        <div class="pop" id="calPop" role="dialog" aria-label="Choose dates"><div class="cal" id="cal"></div></div>
+      </div>
+      <div class="guests">
+        <div class="lbl"><small>Guests</small><span id="gVal" aria-live="polite">2</span></div>
+        <div class="step"><button type="button" id="gMinus" aria-label="Fewer guests">−</button><button type="button" id="gPlus" aria-label="More guests">+</button></div>
+      </div>
+      <div class="go">
+        <button type="button" class="btn wa" id="waBtn">Book on WhatsApp<span class="dock"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg></span></button>
+      </div>
+      <p class="summary" id="sum" aria-live="polite"><span>Pick a room and dates to see your total</span><span>Pay on arrival · Breakfast for one included</span></p>
+    </form>
+  </div>
+</section>
+
+<section class="sec" id="rooms" aria-labelledby="rooms-h">
+  <div class="wrap head">
+    <div>
+      <h2 id="rooms-h" class="rv">Eight ways to stay</h2>
+      <p class="muted rv" style="margin-top:.75rem">From a smart deluxe room for a quick trip to a two-bedroom apartment with Alexa for the family. Every rate includes breakfast for one.</p>
+    </div>
+    <div class="rail-ctl">
+      <button class="rnd" id="prev" aria-label="Previous rooms"><svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 8H3M7 4 3 8l4 4"/></svg></button>
+      <button class="rnd" id="next" aria-label="Next rooms"><svg width="18" height="18" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></button>
+    </div>
+  </div>
+  <div class="rail" id="rail" tabindex="0" aria-label="Rooms, drag or scroll sideways"></div>
+  <div class="wrap note-line"><span>Check-in 2:00 PM</span><span>Check-out 12:00 noon</span><span>Prices per night in naira</span></div>
+</section>
+
+<section class="sec dark" id="pool" aria-labelledby="pool-h">
+  <div class="wrap">
+    <div class="head">
+      <h2 id="pool-h" class="rv">Spend the afternoon by the water</h2>
+      <p class="muted rv">A mosaic-tiled pool with its own waterfall wall, loungers and a bar a few steps away. The gym, snooker room and lounge are inside when the rain comes.</p>
+    </div>
+    <div class="bento">
+      <figure class="tile a1 rv"><img src="img/waterfall.webp" width="900" height="675" loading="lazy" decoding="async" alt="Waterfall wall pouring into the blue mosaic pool, red loungers behind"><figcaption class="cap">Waterfall pool</figcaption></figure>
+      <figure class="tile a2 rv"><img src="img/pool-deck.webp" width="900" height="675" loading="lazy" decoding="async" alt="Pool deck with steel ladder and loungers"><figcaption class="cap">Loungers &amp; deck</figcaption></figure>
+      <div class="tile t a3 rv"><b>24/7</b><p>Power, no generator breaks</p></div>
+      <div class="tile t a4 rv"><b>Wi-Fi</b><p>Free, in every room and by the pool</p></div>
+      <figure class="tile a5 rv"><img src="img/gym.webp" width="700" height="933" loading="lazy" decoding="async" alt="Gym with treadmills and weights"><figcaption class="cap">Gym</figcaption></figure>
+      <figure class="tile a6 rv"><img src="img/snooker.webp" width="800" height="600" loading="lazy" decoding="async" alt="Snooker table in the games room"><figcaption class="cap">Snooker room</figcaption></figure>
+      <figure class="tile a7 rv"><img src="img/lounge.webp" width="900" height="675" loading="lazy" decoding="async" alt="Lounge with sofas and bar"><figcaption class="cap">Lounge &amp; bar</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="shuttle" aria-labelledby="sh-h">
+  <div class="wrap shuttle">
+    <div>
+      <h2 id="sh-h" class="rv">Landing at Port Harcourt airport? We'll be there.</h2>
+      <p class="muted rv" style="margin-top:1rem;max-width:44ch">Skip the taxi queue at Omagwa. Our driver brings you straight to Radio Estate, about 20 km (20 minutes on clear roads), and helps with your bags.</p>
+      <ol class="steps">
+        <li class="rv"><div><b>Send your flight on WhatsApp</b><p>Flight number and arrival time, at least a few hours before you land.</p></div></li>
+        <li class="rv"><div><b>Meet your driver at arrivals</b><p>Port Harcourt International Airport, Omagwa.</p></div></li>
+        <li class="rv"><div><b>Check in and cool off</b><p>Your room is ready from 2:00 PM. The pool is open from the moment you arrive.</p></div></li>
+      </ol>
+      <a class="btn dark rv" id="shuttleBtn" href="#" target="_blank" rel="noopener">Arrange a pickup<span class="dock"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+    </div>
+    <div class="route rv" id="route" role="img" aria-label="Route from Port Harcourt International Airport to Jiss Apartments in Radio Estate">
+      <svg viewBox="0 0 400 400" role="img" aria-hidden="true">
+        <path class="mnr" d="M135 -59 147 -61 163 -56 184 -80 216 -66 238 -52 240 -48 236 -40 233 -8 224 9 225 16 M102 302 103 311 89 325 88 328 100 340 109 342 117 354 139 356 153 367 163 364 168 367 231 375 244 395 257 405 M269 415 287 438 293 441 M230 228 283 264 292 290 299 292 321 288 M215 354 234 304 236 278 226 241 231 220 223 208 220 195 203 169 208 127 204 109 M186 220 189 237 183 254 182 268 185 282 183 309 179 320 182 327 182 339 M135 -44 136 -32 122 -13 125 10 109 61 120 72 125 86 130 92 128 103 M204 107 203 108 M204 109 204 107 M218 372 215 357 M214 357 218 372 M203 109 205 135 202 169 220 195 222 207 230 220 226 241 235 278 234 304 214 354 M213 355 215 356 M159 364 168 358 176 357 179 354 M154 422 152 409 155 396 146 377 155 367 M288 515 285 516 280 513 270 495 265 457 268 450 260 418 262 411 M262 411 260 418 265 446 267 450 264 456 270 495 280 514 285 517 288 515 M183 343 183 340 M240 -48 248 -41 250 -27 264 -1 265 5 261 17 266 20 279 35 282 40 281 46 288 54 284 82 276 106 278 117 286 128 282 137 M126 103 134 123 152 186 150 194 160 198 168 199 170 206 186 219 M186 219 204 219 225 212 M225 16 200 62 207 81 205 99 M225 212 225 212 M257 405 245 395 231 375 168 366 163 364 153 367 139 356 117 354 109 342 100 339 89 328 89 325 103 310 102 302 M216 356 213 355 M215 356 216 356 M213 355 213 355 M102 302 101 291 M263 410 263 410 M263 410 263 410 M292 441 286 438 269 415 M262 411 262 411 M262 411 263 411 M101 291 111 275 128 257 131 248 140 239 155 236 186 220 M186 219 186 219 M94 122 77 119 57 123 45 119 M95 121 94 122 M94 122 96 122 M205 99 204 107 M205 99 205 99 M155 367 155 367 M117 32 101 20 96 13 98 12 M257 405 263 410 M263 410 257 405 M269 415 263 410 M263 410 269 415 M269 416 263 410 M262 410 257 404 M257 404 262 410 M263 411 263 411 M263 411 263 411 M263 411 269 416 M182 340 179 354 M179 354 183 343"/><path class="mjr" d="M203 108 146 99 126 103 111 119 95 121 M204 109 247 115 260 126 291 141 303 150 320 152 335 162 348 166 M348 165 335 162 319 152 304 150 291 141 261 126 248 116 236 112 223 112 204 109 M203 108 203 108 M95 122 111 120 126 103 146 99 203 109 M88 304 83 307 M83 307 88 305 M315 376 242 367 220 358 M182 339 141 328 103 302 95 302 88 304 M88 305 96 302 104 302 142 329 182 340 M83 307 13 338 3 339 -104 244 -115 239 -162 226 -171 222 -215 172 -262 140 -269 132 -271 121 -262 82 -262 69 -287 1 -319 -69 -327 -76 -336 -80 -400 -87 -412 -85 -432 -77 M220 359 242 367 314 376 M-73 273 -3 336 4 340 12 339 83 307 M182 339 183 340 M183 340 182 339 M220 358 183 340 M183 340 220 359 M95 121 95 121 M95 122 95 121 M95 121 95 122 M95 121 73 113 64 106 53 78 45 41 36 29 27 27 M27 27 35 28 44 41 53 79 65 107 73 114 95 121"/>
+        <path class="road" d="M214.4 28.2 213.3 30.5 216.0 32.0 200.1 62.9 200.8 66.9 206.7 78.4 207.6 84.9 202.9 108.8 205.4 122.7 205.5 134.6 201.9 167.0 204.0 173.1 219.7 194.8 222.3 207.4 230.5 220.2 230.3 227.3 226.3 235.6 226.1 241.2 235.2 277.1 234.3 301.8 224.8 330.6 213.2 355.1 217.4 371.4 169.4 366.5 167.4 369.7 164.6 366.1"/>
+        <path class="path" id="routePath" d="M214.4 28.2 213.3 30.5 216.0 32.0 200.1 62.9 200.8 66.9 206.7 78.4 207.6 84.9 202.9 108.8 205.4 122.7 205.5 134.6 201.9 167.0 204.0 173.1 219.7 194.8 222.3 207.4 230.5 220.2 230.3 227.3 226.3 235.6 226.1 241.2 235.2 277.1 234.3 301.8 224.8 330.6 213.2 355.1 217.4 371.4 169.4 366.5 167.4 369.7 164.6 366.1"/>
+        <text class="rn" x="224" y="70">Airport Rd</text>
+        <text class="rn" x="212" y="128">Igwuruta–Omagwa Rd</text>
+        <text class="rn" x="240" y="232">Elipokwuodu Rd</text>
+        <text class="rn" x="226" y="352">East–West Rd</text>
+        <g transform="translate(214 28)"><circle r="17" fill="#0f0e0c"/><path d="M-7 1.5 7-4.6l.8 1.5-4.6 3 2.3 4.6-1.5.8-3-3.8-3 1.5v1.5h-1.5l-.8-2.3-2.3-.8v-1.5z" fill="#e2c37a"/></g>
+        <text class="big" x="190" y="26" text-anchor="end">PH International Airport</text><text x="190" y="43" text-anchor="end">Omagwa</text>
+        <g transform="translate(165 366)"><circle r="22" fill="#c9a14a" opacity=".25"/><circle r="13" fill="#0f0e0c"/><path d="M0-6 5 5H2.7L0-1-2.7 5H-5z" fill="#fff"/></g>
+        <text class="big" x="140" y="362" text-anchor="end">Jiss</text><text x="140" y="379" text-anchor="end">Radio Estate, Ozuoba</text>
+        <g class="car" id="car"><path class="pl-sh" d="M0-13c1.6 0 2.2 1.6 2.2 3.2V-3.5L12 2v2.8L2.2 2v5.6l4.2 3V13L0 11.6-6.4 13v-2.4l4.2-3V2L-12 4.8V2l9.8-5.5v-6.3c0-1.6.6-3.2 2.2-3.2z" transform="translate(5 8) scale(.9)"/><path class="pl" d="M0-13c1.6 0 2.2 1.6 2.2 3.2V-3.5L12 2v2.8L2.2 2v5.6l4.2 3V13L0 11.6-6.4 13v-2.4l4.2-3V2L-12 4.8V2l9.8-5.5v-6.3c0-1.6.6-3.2 2.2-3.2z"/></g>
+      </svg>
+      <small class="osm">© OpenStreetMap contributors</small>
+    </div>
+  </div>
+</section>
+
+<section class="sec" style="padding-top:0" aria-labelledby="rv-h">
+  <div class="wrap">
+    <h2 id="rv-h" class="sr">Guest reviews</h2>
+    <div class="quote rv" id="quote">
+      <div class="score"><b>4.6</b><div class="stars" aria-hidden="true">★★★★★</div><p class="small" style="opacity:.7">16 reviews on Google</p></div>
+      <div>
+        <div class="slides" id="slides">
+          <div class="slide on">
+            <p class="said">Clean and new, and every room is designed differently.</p>
+            <div class="chips"><span>Power never went off</span><span>Very secure</span><span>Plenty of parking</span><span>Relaxing pool</span><span>Good bar &amp; food</span></div>
+            <p class="who">Summary of a review by boumo · May 2026</p>
+          </div>
+          <div class="slide">
+            <p class="said">Cosy, top-notch rooms, and some of them run on Alexa.</p>
+            <div class="chips"><span>Pool &amp; snooker</span><span>Outdoor bar</span><span>Breakfast</span><span>Wi-Fi &amp; Netflix</span><span>Close to the main road</span></div>
+            <p class="who">Summary of a review by Kesit · January 2026</p>
+          </div>
+        </div>
+        <div class="dots" role="group" aria-label="Reviews">
+          <button type="button" aria-current="true" aria-label="Review 1"><i></i></button>
+          <button type="button" aria-current="false" aria-label="Review 2"><i></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="visit" style="padding-top:0" aria-labelledby="visit-h">
+  <div class="wrap loc">
+    <div>
+      <h2 id="visit-h" class="rv">Find us off NTA Road</h2>
+      <div class="map rv" style="margin-top:1.75rem" id="map">
+        <img src="img/exterior.webp" width="1000" height="1333" loading="lazy" decoding="async" alt="Jiss Apartments &amp; Hotel gate and building in Radio Estate">
+        <div class="ov"><span class="small"><b>5 Jiss Drive</b>, Radio Estate</span><button class="btn sm dark" id="mapBtn" type="button">Show map<span class="dock"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></button></div>
+      </div>
+      <dl class="addr rv">
+        <div><dt>Address</dt><dd>No. 5 Jiss Drive, off Industrial Gate, Radio Estate, NTA Road, Port Harcourt, Rivers State</dd></div>
+        <div><dt>Landmarks</dt><dd>Mountain of Fire church, Ozuoba, AIT Industrial Gate</dd></div>
+        <div><dt>Call or WhatsApp</dt><dd><a href="tel:+2349167630305">0916 763 0305</a> · <a href="tel:+2349043101968">0904 310 1968</a></dd></div>
+      </dl>
+    </div>
+    <div>
+      <h2 class="rv" style="margin-bottom:1.75rem">Good to know</h2>
+      <div class="acc" id="acc">
+        <div class="acc-i open"><button aria-expanded="true"><span class="n">01</span>Check-in and check-out<span class="x"></span></button><div class="acc-p"><div><p>Check-in is from 2:00 PM and check-out is by 12:00 noon. Arriving early? Message us and we'll try to have your room ready, or leave your bags and head to the pool.</p></div></div></div>
+        <div class="acc-i"><button aria-expanded="false"><span class="n">02</span>Breakfast<span class="x"></span></button><div class="acc-p"><div><p>Every room comes with complimentary breakfast for one guest.</p></div></div></div>
+        <div class="acc-i"><button aria-expanded="false"><span class="n">03</span>Paying for your stay<span class="x"></span></button><div class="acc-p"><div><p>Reserve on WhatsApp or by phone and pay on arrival.</p></div></div></div>
+        <div class="acc-i"><button aria-expanded="false"><span class="n">04</span>Smoking<span class="x"></span></button><div class="acc-p"><div><p>All rooms are non-smoking. Smoking in a room attracts a ₦100,000 fine and immediate check-out without a refund.</p></div></div></div>
+        <div class="acc-i"><button aria-expanded="false"><span class="n">05</span>Airport pickup<span class="x"></span></button><div class="acc-p"><div><p>Pickups from Port Harcourt International Airport are arranged on request. Send your flight details on WhatsApp and we'll confirm the driver and the fare.</p></div></div></div>
+        <div class="acc-i"><button aria-expanded="false"><span class="n">06</span>Long stays and business trips<span class="x"></span></button><div class="acc-p"><div><p>Studios and apartments have kitchenettes and lounge space for longer stays. Ask about weekly and company rates.</p></div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot" id="foot">
+  <div class="bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2>Your room is waiting by the pool.</h2>
+    <div class="cta">
+      <a class="btn" href="#top" data-focus-book>Plan your stay<span class="dock"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+      <a class="btn wa" style="--bg:#fff" href="https://wa.me/2349167630305" target="_blank" rel="noopener">WhatsApp us<span class="dock"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></a>
+    </div>
+    <div class="fgrid">
+      <div><h3>Jiss Apartments &amp; Hotel</h3><p>No. 5 Jiss Drive, off Industrial Gate, Radio Estate, NTA Road, Port Harcourt</p></div>
+      <div><h3>Stay</h3><a href="#rooms">Rooms &amp; prices</a><a href="#pool">Pool &amp; facilities</a><a href="#shuttle">Airport pickup</a></div>
+      <div><h3>Contact</h3><a href="tel:+2349167630305">0916 763 0305</a><a href="tel:+2349043101968">0904 310 1968</a><a href="mailto:jissapartment@gmail.com">jissapartment@gmail.com</a></div>
+      <div><h3>Visit</h3><a href="https://www.google.com/maps/search/?api=1&amp;query=Jiss+Apartments+%26+Hotel+Radio+Estate+Port+Harcourt" target="_blank" rel="noopener">Open in Google Maps</a><a href="#visit">House rules</a></div>
+    </div>
+    <div class="legal"><span>© 2026 Jiss Apartments &amp; Hotel</span><span>Port Harcourt, Rivers State</span></div>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="https://wa.me/2349167630305" target="_blank" rel="noopener" aria-label="Chat with Jiss on WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.1-4.7-4.1-4.9-4.3-.1-.2-1.2-1.6-1.2-3s.7-2.1 1-2.4c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.1 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.2Z"/></svg></a>
+<div class="toasts" id="toasts" aria-live="polite"></div>
+
+<script id="fs" type="x-shader/x-fragment">
+precision highp float;
+uniform vec2 uRes; uniform float uT; uniform vec3 uRo; uniform vec3 uTa; uniform float uNight; uniform float uF;
+uniform vec4 uRip[6];
+const float L=1.05; const float W=1.9; const float D=.78; const float H=-.06;
+const float ZP=-2.02; const float ZB=-2.5;
+vec3 SUN=normalize(vec3(-.45,.8,-.55));
+
+float hash(vec2 p){vec3 p3=fract(vec3(p.xyx)*.1031);p3+=dot(p3,p3.yzx+33.33);return fract((p3.x+p3.y)*p3.z);}
+vec2 hash2(vec2 p){vec3 p3=fract(vec3(p.xyx)*vec3(.1031,.103,.0973));p3+=dot(p3,p3.yzx+33.33);return fract((p3.xx+p3.yz)*p3.zy);}
+float noise(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(hash(i),hash(i+vec2(1,0)),f.x),mix(hash(i+vec2(0,1)),hash(i+vec2(1,1)),f.x),f.y);}
+
+float waterH(vec2 p,out vec2 g){
+  float h=0.;g=vec2(0.);vec2 d;float ph;
+  d=normalize(vec2(1.,.3));  ph=dot(d,p)*9.+uT*1.7;  h+=.0035*sin(ph);g+=.0035*9.*d*cos(ph);
+  d=normalize(vec2(-.4,1.)); ph=dot(d,p)*13.+uT*2.1; h+=.0025*sin(ph);g+=.0025*13.*d*cos(ph);
+  d=normalize(vec2(.7,-.8)); ph=dot(d,p)*19.+uT*2.9; h+=.0014*sin(ph);g+=.0014*19.*d*cos(ph);
+  d=normalize(vec2(-1.,-.2));ph=dot(d,p)*27.+uT*3.6; h+=.0009*sin(ph);g+=.0009*27.*d*cos(ph);
+  vec2 s=p-vec2(0.,-W+.3);float r=length(s)+1e-4;float e=exp(-r*1.6)*.006;ph=r*34.-uT*7.;
+  h+=e*sin(ph);g+=e*34.*cos(ph)*s/r;
+  for(int i=0;i<6;i++){
+    vec4 R=uRip[i];float age=uT-R.z;
+    if(age<0.||age>5.)continue;
+    vec2 q=p-R.xy;float rr=length(q)+1e-4;float fr=age*.6;
+    float en=exp(-pow((rr-fr)*3.5,2.))*exp(-age*.8)*R.w*.04/(1.+rr*1.2);
+    ph=(rr-fr)*32.;h+=en*sin(ph);g+=en*32.*cos(ph)*q/rr;
+  }
+  return h;
+}
+float voro(vec2 p){vec2 i=floor(p),f=fract(p);float d1=8.,d2=8.;
+  for(int y=-1;y<=1;y++)for(int x=-1;x<=1;x++){vec2 o=vec2(float(x),float(y));vec2 h=hash2(i+o);h=.5+.42*sin(uT*.8+6.2831*h);vec2 r=o+h-f;float d=dot(r,r);if(d<d1){d2=d1;d1=d;}else if(d<d2)d2=d;}
+  return sqrt(d2)-sqrt(d1);}
+vec3 caustic(vec2 p){
+  vec2 q=p;p+=.07*vec2(sin(p.y*3.+uT*.7),cos(p.x*3.-uT*.6));
+  float a=voro(p*7.);
+  float b=sin(p.x*21.+uT*1.3+sin(p.y*17.-uT))*sin(p.y*19.-uT*1.1+sin(p.x*15.+uT*.8));
+  float v=.35+1.1*noise(q*1.7+uT*.12);
+  vec3 c=vec3(pow(1.-smoothstep(0.,.075,a),3.),pow(1.-smoothstep(0.,.1,a),3.),pow(1.-smoothstep(0.,.135,a),3.));
+  return (c*.85+smoothstep(.6,1.,b)*.14)*v;}
+
+vec3 mosaic(vec2 uv,float dist,float wall){
+  float ts=.034;vec2 ti=floor(uv/ts);vec2 f=fract(uv/ts);
+  vec3 lt=vec3(.56,.84,.98),md=vec3(.24,.55,.86),dk=vec3(.06,.3,.7);
+  vec3 c=lt;
+  if(wall<.5){vec2 q=mod(ti,12.)-6.;float m=abs(q.x)+abs(q.y);
+    if(abs(m-5.)<1.)c=dk;else if(abs(m-2.)<.5)c=md;else if(m<.5)c=dk;}
+  else{float col=mod(ti.x,10.);float z=abs(col-5.);
+    float y=mod(ti.y,8.);c=md;
+    if(abs(y-z*.8-1.)<.6)c=lt;else if(abs(y-z*.8-3.)<.6)c=dk;}
+  c*=.9+.16*hash(ti);
+  float gr=min(step(f.x,.09)+step(f.y,.09),1.)*(1.-smoothstep(2.,5.5,dist));
+  return mix(c,vec3(.84,.9,.92),gr*.5);}
+
+float iBox(vec3 ro,vec3 rd,vec3 c,vec3 h,out vec3 n){
+  vec3 m=1./rd;vec3 k=m*(ro-c);vec3 a=abs(m)*h;vec3 t1=-k-a,t2=-k+a;
+  float tN=max(max(t1.x,t1.y),t1.z),tF=min(min(t2.x,t2.y),t2.z);
+  if(tN>tF||tF<0.)return 1e9;
+  n=-sign(rd)*step(t1.yzx,t1.xyz)*step(t1.zxy,t1.xyz);return tN;}
+float sdRB(vec3 p,vec3 b,float r){vec3 q=abs(p)-b+r;return length(max(q,0.))+min(max(q.x,max(q.y,q.z)),0.)-r;}
+vec2 lounge(vec3 p){
+  float z=clamp(floor((p.z+1.15)/.62+.5),0.,2.);vec3 q=p-vec3(-L-.62,0.,-1.15+z*.62);
+  float seat=sdRB(q-vec3(.04,.13,0.),vec3(.3,.028,.15),.025);
+  vec3 b=q-vec3(-.33,.25,0.);float c=cos(.75),s=sin(.75);b.xy=mat2(c,-s,s,c)*b.xy;
+  float back=sdRB(b,vec3(.025,.16,.15),.022);
+  float pil=sdRB(b-vec3(.04,.08,0.),vec3(.03,.04,.09),.03);
+  float cush=min(min(seat,back),pil);
+  float fr=sdRB(q-vec3(.0,.085,0.),vec3(.34,.015,.14),.01);
+  vec3 lq=vec3(abs(q.x)-.3,q.y-.04,abs(q.z)-.12);fr=min(fr,sdRB(lq,vec3(.012,.045,.012),.006));
+  return cush<fr?vec2(cush,1.):vec2(fr,2.);}
+float sdCap(vec3 p,vec3 a,vec3 b,float r){vec3 pa=p-a,ba=b-a;return length(pa-ba*clamp(dot(pa,ba)/dot(ba,ba),0.,1.))-r;}
+const float LZ=.95;
+float ladder(vec3 p){
+  vec3 q=p;q.z=abs(q.z-LZ)-.14;float r=.016;
+  float d=sdCap(q,vec3(L+.2,0.,0.),vec3(L+.2,.24,0.),r);
+  d=min(d,sdCap(q,vec3(L+.2,.24,0.),vec3(L+.14,.33,0.),r));
+  d=min(d,sdCap(q,vec3(L+.14,.33,0.),vec3(L+.02,.35,0.),r));
+  d=min(d,sdCap(q,vec3(L+.02,.35,0.),vec3(L-.08,.27,0.),r));
+  d=min(d,sdCap(q,vec3(L-.08,.27,0.),vec3(L-.1,H-.5,0.),r));
+  vec3 s=p-vec3(L-.1,0.,LZ);s.y=mod(s.y+.17,.26)-.13;
+  d=min(d,max(sdRB(s,vec3(.045,.01,.14),.005),max(p.y-H+.12,-.62-p.y)));
+  return d;}
+vec3 ldnorm(vec3 p){vec2 e=vec2(.002,-.002);
+  return normalize(e.xyy*ladder(p+e.xyy)+e.yyx*ladder(p+e.yyx)+e.yxy*ladder(p+e.yxy)+e.xxx*ladder(p+e.xxx));}
+vec3 lnorm(vec3 p){vec2 e=vec2(.002,-.002);
+  return normalize(e.xyy*lounge(p+e.xyy).x+e.yyx*lounge(p+e.yyx).x+e.yxy*lounge(p+e.yxy).x+e.xxx*lounge(p+e.xxx).x);}
+float sdRect(vec2 p,vec2 b){vec2 q=abs(p)-b;return length(max(q,0.))+min(max(q.x,q.y),0.);}
+
+vec3 wood(vec2 p,float dist){
+  float pw=.2,pl=1.3;float col=floor(p.x/pw);float off=hash(vec2(col,3.))*pl;float row=floor((p.y+off)/pl);
+  vec2 f=vec2(fract(p.x/pw),fract((p.y+off)/pl));float id=hash(vec2(col,row));
+  vec3 b=mix(vec3(.8,.69,.56),vec3(.87,.78,.66),id);
+  float gn=noise(vec2(p.x*40.,p.y*2.5+id*9.))*.6+noise(vec2(p.x*110.,p.y*6.))*.4;
+  b*=.93+.1*gn;
+  float gap=max(step(f.x,.012),step(f.y,.004)+step(.996,f.y))*(1.-smoothstep(3.,7.,dist));
+  return mix(b,vec3(.6,.52,.43),gap*.6);}
+
+vec3 env(vec3 d){
+  float y=max(d.y,0.);
+  vec3 day=mix(vec3(.82,.85,.88),vec3(.55,.66,.8),smoothstep(0.,.7,y));
+  day+=vec3(1.,.95,.85)*(pow(max(dot(d,SUN),0.),24.)*.35);
+  day=mix(vec3(.5,.52,.55),day,smoothstep(.05,.3,d.y));
+  vec3 nt=mix(vec3(.16,.1,.07),vec3(.02,.025,.05),smoothstep(0.,.5,y));
+  nt=mix(vec3(.06,.06,.07),nt,smoothstep(.05,.3,d.y));
+  return mix(day,nt,uNight);}
+
+float poolLight(vec3 p){
+  float s=0.;
+  for(int i=0;i<3;i++){float z=-1.2+float(i)*1.2;
+    vec3 a=vec3(-L,-.28,z)-p,b=vec3(L,-.28,z)-p;
+    s+=exp(-dot(a,a)*2.2)+exp(-dot(b,b)*2.2);}
+  return s;}
+
+float sunLit(vec3 p){
+  float l=1.;
+  if(p.y<0.){float t=(-p.y)/SUN.y;vec2 e=p.xz+SUN.xz*t;l=smoothstep(-.03,.03,-sdRect(e,vec2(L,W)));}
+  float tz=(ZB-p.z)/SUN.z;if(tz>0.)l*=smoothstep(1.5,1.66,p.y+SUN.y*tz);
+  return l;}
+vec3 lightSurf(vec3 c,vec3 p,float under,vec3 caus){
+  vec3 dayC=c*(.84+caus*.5);
+  vec3 ntC=c*(.08+poolLight(p)*1.5)*vec3(.7,1.,1.08)+vec3(0.,.16,.2)*poolLight(p);
+  vec3 r=mix(dayC,ntC,uNight);
+  return under>.5?r:mix(c*.92,c*.1,uNight);}
+
+vec3 underwater(vec3 o,vec3 d){
+  float tf=(-D-o.y)/d.y;
+  vec2 t1=(vec2(-L,-W)-o.xz)/d.xz,t2=(vec2(L,W)-o.xz)/d.xz;vec2 tm=max(t1,t2);
+  float tw=min(tm.x,tm.y);float t=min(tf,tw);vec3 p=o+d*t;float dist=length(p-uRo);
+  vec3 c;vec3 ca;
+  if(tf<tw){c=mosaic(p.xz+vec2(L,W),dist,0.);ca=caustic(p.xz);
+    float ao=smoothstep(0.,.3,min(L-abs(p.x),W-abs(p.z)));c*=.72+.28*ao;}
+  else{bool xw=tm.x<tm.y;float s=xw?p.z:p.x;c=mosaic(vec2(s+5.,-p.y),dist,1.);ca=caustic(vec2(s,p.y*1.6)+3.)*.55;
+    c*=.8+.2*smoothstep(-D,-D+.25,p.y);}
+  float lit=sunLit(p);ca*=lit;
+  c=lightSurf(c,p,1.,ca);c*=mix(1.,.62+.38*lit,1.-uNight);
+  {vec3 bn;float tb=iBox(o,d,vec3(L-.07,-.36,LZ),vec3(.06,.3,.17),bn);
+   if(tb<t){float s=max(tb,0.);
+    for(int i=0;i<16;i++){vec3 q=o+d*s;float h=ladder(q);if(h<.002){vec3 n=ldnorm(q);
+        c=mix(vec3(.62,.8,.86),vec3(.95),pow(max(dot(reflect(d,n),vec3(0.,1.,0.)),0.),6.))*lightSurf(vec3(1.),q,1.,vec3(.2));t=s;break;}
+      s+=h;if(s>tb+.7)break;}}}
+  float path=t+(-o.y);
+  vec3 ab=exp(-path*vec3(.5,.12,.04));
+  c*=ab;
+  c+=mix(vec3(.04,.22,.34),vec3(.0,.3,.38)*(.35+poolLight(p)*.8),uNight)*(1.-exp(-path*.9));
+  return c;}
+
+vec3 stoneWall(vec2 q,float dist){
+  vec2 bs=vec2(.075,.045);float row=floor(q.y/bs.y);vec2 u=vec2(q.x/bs.x+mod(row,2.)*.5,q.y/bs.y);vec2 id=floor(u),f=fract(u);
+  float h=hash(id+row*7.);
+  vec3 c=h<.33?vec3(.22,.23,.24):(h<.66?vec3(.42,.4,.37):vec3(.55,.45,.33));
+  c=mix(c,vec3(.4,.38,.35),.25);c*=.88+.2*noise(q*90.);
+  float gr=min(step(f.x,.05)+step(f.y,.07),1.)*(1.-smoothstep(3.,7.,dist));
+  return mix(c,vec3(.7,.68,.64),gr*.6);}
+
+void main(){
+  vec2 uv=(gl_FragCoord.xy-.5*uRes)/uRes.y;
+  vec3 ro=uRo;vec3 ww=normalize(uTa-ro);vec3 uu=normalize(cross(ww,vec3(0.,1.,0.)));vec3 vv=cross(uu,ww);
+  vec3 rd=normalize(uv.x*uu+uv.y*vv+uF*ww);
+  vec3 col=env(rd);float T=1e9;
+
+  if(rd.y<0.){
+    float t0=-ro.y/rd.y;vec3 p=ro+rd*t0;
+    if(abs(p.x)<L&&abs(p.z)<W){
+      vec2 t1=(vec2(-L,-W)-ro.xz)/rd.xz,t2=(vec2(L,W)-ro.xz)/rd.xz;vec2 tm=max(t1,t2);float tf=min(tm.x,tm.y);
+      float tw=(H-ro.y)/rd.y;
+      if(tf<tw){vec3 q=ro+rd*tf;bool xw=tm.x<tm.y;float s=xw?q.z:q.x;
+        col=mosaic(vec2(s+5.,-q.y),tf,1.);col=lightSurf(col,q,0.,vec3(0.));col*=.75+.25*smoothstep(H,H+.03,q.y);
+        col=mix(col,col*vec3(.7,1.3,1.5)+vec3(0.,.1,.18),uNight*.6);T=tf;}
+      else{
+        vec3 pw=ro+rd*tw;vec2 g;waterH(pw.xz,g);
+        vec3 n=normalize(vec3(-g.x,1.,-g.y));
+        float fr=.02+.98*pow(1.-max(dot(n,-rd),0.),5.);
+        vec3 rr=reflect(rd,n);vec3 rc=env(rr);
+        if(rr.z<0.){float tb=(ZB-pw.z)/rr.z;vec3 pb=pw+rr*tb;if(pb.y<1.6)rc=mix(vec3(.5,.52,.54),vec3(.05,.045,.04),uNight);
+          tb=(ZP-pw.z)/rr.z;pb=pw+rr*tb;if(abs(pb.x)<.55&&pb.y<.9)rc=mix(vec3(.32,.3,.28),vec3(.3,.2,.1),uNight);}
+        vec3 rf=refract(rd,n,.75);
+        vec3 uc=underwater(pw,rf);
+        col=mix(uc,rc,fr);
+        col+=vec3(1.,.96,.88)*pow(max(dot(rr,SUN),0.),900.)*.8*(1.-uNight);
+        col+=vec3(1.,.8,.5)*pow(max(dot(rr,normalize(vec3(.2,.35,-1.))),0.),200.)*1.4*uNight;
+        vec2 fq=(pw.xz-vec2(0.,-W+.3))*vec2(1.,2.);float fo=smoothstep(.36,0.,length(fq))*(.45+.55*smoothstep(.05,.35,voro(pw.xz*26.+vec2(0.,uT*1.5))))*(.7+.3*noise(pw.xz*14.+uT*2.));
+        col=mix(col,mix(vec3(.95),vec3(.6,.75,.85),uNight),fo*.85);
+        T=tw;}
+    } else {
+      vec2 lp=p.xz;float sd=sdRect(lp,vec2(L,W));
+      vec3 c=wood(lp,t0);
+      c+=vec3(.07)*(1.-smoothstep(0.,.014,sd));
+      vec3 dayC=c*(.9-.25*exp(-max(ZP-lp.y+.7,0.)*0.)*0.);
+      float sh=1.-.35*smoothstep(.6,0.,abs(lp.x))*smoothstep(ZP-.4,ZP,lp.y)*step(lp.y,ZP+.05);
+      dayC*=sh*(.7+.3*sunLit(vec3(lp.x,0.,lp.y)))*(.78+.22*smoothstep(0.,.35,lp.y-ZB));
+      for(int i=0;i<3;i++){float z=-1.15+float(i)*.62;dayC*=1.-.4*(1.-smoothstep(0.,.1,sdRect(lp-vec2(-L-.6,z+.03),vec2(.32,.14))));}
+      float lamp=exp(-pow(sd-.35,2.)*30.)*.15;
+      vec3 ntC=c*(.06+lamp)+vec3(.05,.22,.32)*exp(-max(sd,0.)*7.)*.6;
+      col=mix(dayC,ntC,uNight);T=t0;
+    }
+  }
+  // red loungers on the far deck, like the real ones (bounded sphere-trace)
+  for(int k=0;k<3;k++){vec3 bn;float tb=iBox(ro,rd,vec3(-L-.64,.21,-1.15+float(k)*.62),vec3(.42,.22,.17),bn);
+   if(tb<T){float t=max(tb,0.);float m=0.;
+    for(int i=0;i<24;i++){vec3 q=ro+rd*t;vec2 h=lounge(q);if(h.x<.002){m=h.y;break;}t+=h.x;if(t>tb+1.)break;}
+    if(m>0.&&t<T){T=t;vec3 q=ro+rd*t;vec3 n=lnorm(q);
+      vec3 bc=m<1.5?vec3(.88,.17,.09):vec3(.05,.045,.04);
+      float dif=.55+.45*max(dot(n,normalize(vec3(.4,.9,.3))),0.);
+      float ao=clamp(.6+q.y*2.2,0.,1.);
+      vec3 sp=vec3(.25)*pow(max(dot(reflect(rd,n),normalize(vec3(.4,.9,.3))),0.),12.)*(m<1.5?.25:.6);
+      col=mix(bc*dif*ao+sp,bc*.05+vec3(0.,.04,.05)*max(n.x,0.),uNight);}}}
+  // chrome ladder rails
+  {vec3 bn;float tb=iBox(ro,rd,vec3(L+.05,.0,LZ),vec3(.19,.38,.18),bn);
+   if(tb<T){float t=max(tb,0.);bool hit=false;
+    for(int i=0;i<28;i++){vec3 q=ro+rd*t;float h=ladder(q);if(h<.0015){hit=true;break;}t+=h;if(t>tb+1.)break;}
+    if(hit&&t<T){vec3 q=ro+rd*t;vec3 n=ldnorm(q);vec3 rr=reflect(rd,n);
+      vec3 c=mix(vec3(.2,.22,.25),vec3(.97,.98,1.),smoothstep(-.15,.55,rr.y))+pow(max(dot(rr,SUN),0.),40.)*(1.-uNight);
+      c=mix(c,env(rr)*.6+vec3(.03,.06,.08)*max(-rr.y,0.),uNight);
+      if(q.y<H)c=mix(c*vec3(.55,.8,.9),vec3(.1,.4,.55),.35);
+      col=mix(col,c,1.);T=t;}}}
+  // back wall
+  if(rd.z<0.){
+    float tb=(ZB-ro.z)/rd.z;vec3 pb=ro+rd*tb;
+    if(tb<T&&pb.y>0.&&pb.y<1.6){float vn=noise(pb.xy*vec2(1.6,2.4));
+      float cl=noise(pb.xy*vec2(3.,4.)+vn*2.)*.6+noise(pb.xy*9.)*.4;
+      float smudge=smoothstep(.62,.9,cl)*.35+smoothstep(.1,0.,abs(cl-.45))*.08;
+      vec3 c=vec3(.68,.69,.7)*(.86+.18*vn+.05*noise(pb.xy*40.))*(1.-smudge);
+      c*=.75+.25*smoothstep(0.,.25,pb.y);
+      if(pb.y>1.5)c=vec3(.24,.27,.28);
+      col=mix(c*.92,c*.08+vec3(.03,.02,.01),uNight);T=tb;}
+    float tp=(ZP-ro.z)/rd.z;vec3 pp=ro+rd*tp;
+    if(tp<T&&abs(pp.x)<.55&&pp.y>0.&&pp.y<.9){
+      vec2 q=vec2(pp.x+.55,pp.y);float e=min(min(q.x,1.1-q.x),.9-q.y);
+      vec3 c=e<.085?wood(vec2(pp.y,pp.x)*1.5,tp)*(e<.012?.7:.95):stoneWall(q,tp);
+      float glow=exp(-pow((pp.y-.72)*8.,2.))*smoothstep(.36,.2,abs(pp.x));
+      col=mix(c*.85,c*.08+vec3(1.,.75,.4)*glow*.35,uNight);T=tp;}
+    // water sheet: a curved glassy curtain (z grows with sqrt of the drop, like a real horizontal launch)
+    {const float Y0=.72,Z0=ZP+.07,C=.4756;
+     vec3 bn;float tb=iBox(ro,rd,vec3(0.,(Y0+H)*.5,(Z0-W+.32)*.5),vec3(.31,(Y0-H)*.5,(-W+.32-Z0)*.5+.02),bn);
+     if(tb<T){float t0=max(tb,0.),dt=.05;float fa=1.;float ta=t0;bool hit=false;
+      for(int i=0;i<14;i++){vec3 q=ro+rd*ta;float f=q.z-Z0-C*sqrt(max(Y0-q.y,0.));
+        if(i>0&&sign(f)!=sign(fa)){hit=true;break;}fa=f;ta+=dt;}
+      if(hit){float a0=ta-dt,a1=ta;
+        for(int i=0;i<5;i++){float m=(a0+a1)*.5;vec3 q=ro+rd*m;float f=q.z-Z0-C*sqrt(max(Y0-q.y,0.));if(sign(f)==sign(fa))a0=m;else a1=m;}
+        float ts=(a0+a1)*.5;vec3 ps=ro+rd*ts;
+        float k=clamp((Y0-ps.y)/(Y0-H),0.,1.);
+        float edge=.27-.03*k+.025*(noise(vec2(ps.y*9.-uT*3.,sign(ps.x)*7.))-.5)*k;
+        if(ts<T&&abs(ps.x)<edge&&ps.y>H&&ps.y<Y0){
+          float drop=max(Y0-ps.y,.004);
+          vec2 fl=vec2(ps.x*26.,ps.y*2.2+uT*2.8);float w1=noise(fl),w2=noise(fl*vec2(2.3,2.)+7.);
+          vec3 n=normalize(vec3((w1-.5)*.5+(w2-.5)*.25,min(C*.5/sqrt(drop),.55),1.));
+          float fr=.03+.97*pow(1.-abs(dot(n,-rd)),5.);
+          vec3 rr=reflect(rd,n);
+          vec2 bq=vec2(ps.x+.55+n.x*.05,ps.y+(w1-.5)*.03);
+          vec3 behind=ps.y>.02&&abs(bq.x-.55)<.47?(stoneWall(bq,ts)+stoneWall(bq+vec2(0.,.035),ts))*.42:col;
+          behind=mix(behind,col,smoothstep(.0,.04,-ps.y+.02));
+          vec3 tr=behind*vec3(.8,.93,1.)+vec3(.04,.07,.09);
+          float sk=noise(vec2(ps.x*70.,ps.y*1.3+uT*5.))*.65+noise(vec2(ps.x*160.,ps.y*2.2+uT*7.))*.35;
+          vec3 c=mix(tr*(.82+.36*sk),vec3(.9,.95,1.),.04+.12*k);
+          c=mix(c,env(rr),fr*.75);
+          c+=vec3(1.,.97,.9)*pow(max(dot(rr,SUN),0.),70.)*1.2*(1.-uNight);
+          float strands=smoothstep(.42,.8,noise(vec2(ps.x*34.,ps.y*3.5+uT*4.6))*.7+sk*.3)*smoothstep(.2,.85,k);
+          float rim=smoothstep(edge-.045,edge-.005,abs(ps.x));
+          float aer=clamp(strands*.7+smoothstep(.72,1.,k)*.4+rim*(.2+.4*k),0.,1.);
+          c=mix(c,vec3(.9,.95,1.),aer*(1.-uNight*.4));
+          c+=vec3(1.)*exp(-pow((Y0-ps.y)*90.,2.))*.35;
+          vec3 nc=behind*.35+vec3(1.,.78,.45)*(.12+.5*exp(-drop*3.))*(.4+.6*aer)+vec3(1.,.8,.55)*pow(max(dot(rr,normalize(vec3(.2,.35,-1.))),0.),30.)*.4;
+          c=mix(c,nc,uNight);
+          float a=smoothstep(edge,edge-.02,abs(ps.x));
+          col=mix(col,c,a);T=min(T,ts);}}}}
+  }
+  col*=1.05-.25*dot(uv*.8,uv*.8);
+  col=pow(col,vec3(.95));
+  gl_FragColor=vec4(col,1.);
+}
+</script>
+
+<script>
+(() => {
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const RM = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const WA = '2349167630305';
+const naira = n => '₦' + n.toLocaleString('en-NG');
+
+/* ---------- data (client rate card, Dec 2026) ---------- */
+const ROOMS = [
+  {id:'deluxe', name:'Deluxe Room', price:45000, meta:'15 sqm · King bed · 2 guests', img:'r-deluxe', w:640, h:480},
+  {id:'super', name:'Super Deluxe Room', price:50000, meta:'20 sqm · King bed · Lounge seat', img:'r-super-deluxe', w:640, h:480},
+  {id:'studio', name:'Studio Room', price:55000, meta:'35 sqm · King bed · Sitting area', img:'r-studio', w:640, h:480},
+  {id:'exec', name:'Executive Studio', price:65000, meta:'45 sqm · Kitchenette · Smart TV', img:'r-exec-studio', w:640, h:853, tag:'Flagship'},
+  {id:'1bed', name:'One Bedroom Apartment', price:100000, meta:'Bedroom + living room · Kitchen', img:'r-one-bed', w:640, h:853},
+  {id:'1bedx', name:'One Bedroom Apartment (Alexa)', price:120000, meta:'Smart home · Voice-controlled lights & TV', img:'r-one-bed-alexa', w:640, h:853, tag:'Alexa'},
+  {id:'2bed', name:'Two Bedroom Apartment', price:130000, meta:'2 bedrooms + living room · Kitchen', img:'r-two-bed', w:640, h:853},
+  {id:'2bedx', name:'Two Bedroom Apartment (Alexa)', price:150000, meta:'60 sqm · Smart home · Family stay', img:'r-two-bed-alexa', w:640, h:853, tag:'Alexa'},
+];
+const st = {room:null, ci:null, co:null, guests:2};
+
+/* ---------- toasts ---------- */
+function toast(msg, icon = '✓') {
+  const t = document.createElement('div'); t.className = 'toast';
+  t.innerHTML = `<i>${icon}</i><span></span>`; t.lastChild.textContent = msg;
+  $('#toasts').append(t);
+  setTimeout(() => { t.classList.add('out'); t.addEventListener('animationend', () => t.remove(), {once:true}); setTimeout(() => t.remove(), 600); }, 2800);
+}
+
+/* ---------- header, fab, reveal ---------- */
+const hdr = $('#hdr'), fab = $('#fab');
+let lastY = -1;
+function onScroll() {
+  const y = scrollY; if (y === lastY) return; lastY = y;
+  hdr.classList.toggle('scrolled', y > 40);
+  fab.classList.toggle('show', y > innerHeight * .85);
+  drawRoute();
+}
+addEventListener('scroll', () => requestAnimationFrame(onScroll), {passive:true});
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {rootMargin:'0px 0px -8% 0px'});
+$$('.rv').forEach(el => io.observe(el));
+new IntersectionObserver(([e]) => e.isIntersecting && $('#foot').classList.add('seen'), {rootMargin:'400px 0px'}).observe($('#foot'));
+
+/* ---------- drawer ---------- */
+const drawer = $('#drawer'), menuBtn = $('#menuBtn');
+function setDrawer(open) {
+  drawer.classList.toggle('open', open); drawer.setAttribute('aria-hidden', !open); drawer.inert = !open; menuBtn.setAttribute('aria-expanded', open);
+  if (open) setTimeout(() => $('.close', drawer).focus(), 80); else menuBtn.focus({preventScroll:true});
+}
+menuBtn.addEventListener('click', () => setDrawer(true));
+drawer.addEventListener('click', e => { if (e.target.closest('[data-close]')) setDrawer(false); });
+drawer.addEventListener('keydown', e => {
+  if (e.key === 'Escape') setDrawer(false);
+  if (e.key === 'Tab') { const f = $$('a,button', drawer); const a = f[0], z = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); } else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); } }
+});
+
+/* ---------- popovers ---------- */
+let openPop = null;
+function pop(btn, el, open) {
+  if (open && openPop && openPop.el !== el) pop(openPop.btn, openPop.el, false);
+  el.classList.toggle('open', open); btn.setAttribute('aria-expanded', open); openPop = open ? {btn, el} : null;
+  if (open) requestAnimationFrame(() => el.scrollIntoView({block:'nearest', behavior:RM ? 'auto' : 'smooth'}));
+}
+document.addEventListener('pointerdown', e => { if (openPop && !openPop.el.contains(e.target) && !openPop.btn.contains(e.target)) pop(openPop.btn, openPop.el, false); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && openPop) { const b = openPop.btn; pop(b, openPop.el, false); b.focus(); } });
+
+/* ---------- room viewer (full-screen, swipeable) ---------- */
+const roomBtn = $('#roomBtn'), viewer = $('#viewer'), vTrack = $('#vTrack'), vThumbs = $('#vThumbs');
+let vi = 0, built = false;
+function chooseRoom(i) {
+  st.room = ROOMS[i]; $('#roomVal').textContent = st.room.name; $('#fRoom').classList.remove('err'); update();
+  let t = $('.thumb', roomBtn); if (!t) { t = document.createElement('img'); t.className = 'thumb'; t.alt = ''; roomBtn.append(t); roomBtn.classList.add('has-img'); }
+  t.src = `img/${st.room.img.replace('r-', 't-')}.webp`;
+}
+function buildViewer() {
+  if (built) return; built = true;
+  vTrack.innerHTML = ROOMS.map((r, i) => `<figure class="v-slide" role="group" aria-roledescription="slide" aria-label="${i + 1} of ${ROOMS.length}: ${r.name}"><img src="img/${r.img}.webp" srcset="img/${r.img}.webp 640w, img/${r.img.replace('r-', 'v-')}.webp 900w" sizes="(max-width:760px) 100vw, 1200px" width="${r.w}" height="${r.h}" alt="Inside the ${r.name}" ${i ? 'loading="lazy"' : ''} decoding="async" draggable="false"></figure>`).join('');
+  vThumbs.innerHTML = ROOMS.map((r, i) => `<button type="button" data-v="${i}" aria-label="${r.name}" aria-current="false"><img src="img/${r.img.replace('r-', 't-')}.webp" alt="" width="96" height="76"></button>`).join('');
+}
+function showInfo(i) {
+  if (i === vi && $('#vTitle').dataset.i == i) return;
+  vi = i; const r = ROOMS[i]; $('#vTitle').dataset.i = i;
+  $('#vTitle').textContent = r.name; $('#vMeta').textContent = r.meta; $('#vCount').textContent = `${i + 1} / ${ROOMS.length}`;
+  $('#vPrice').innerHTML = `<b>${naira(r.price)}</b><small>a night · breakfast included</small>`;
+  const tg = $('#vTag'); tg.hidden = !r.tag; tg.textContent = r.tag || '';
+  $('#vPick').firstChild.textContent = st.room === r ? 'Keep this room' : 'Choose this room';
+  [...vTrack.children].forEach((s, j) => s.classList.toggle('cur', j === i));
+  $$('button', vThumbs).forEach((b, j) => b.setAttribute('aria-current', j === i));
+  const tb = vThumbs.children[i]; vThumbs.scrollTo({left:tb.offsetLeft - (vThumbs.clientWidth - tb.offsetWidth) / 2, behavior:RM ? 'auto' : 'smooth'}); // scrollIntoView would also scroll the clipped panel
+  $('#vPrev').disabled = i === 0; $('#vNext').disabled = i === ROOMS.length - 1;
+}
+function goTo(i, smooth = true) { i = Math.max(0, Math.min(ROOMS.length - 1, i)); vTrack.scrollTo({left:i * vTrack.clientWidth, behavior:smooth && !RM ? 'smooth' : 'auto'}); showInfo(i); }
+function openViewer(i) {
+  buildViewer(); viewer.classList.add('open'); viewer.inert = false; viewer.setAttribute('aria-hidden', 'false'); roomBtn.setAttribute('aria-expanded', 'true');
+  document.documentElement.style.overflow = 'hidden';
+  requestAnimationFrame(() => { goTo(i, false); $('#vPick').focus({preventScroll:true}); });
+}
+function closeViewer() {
+  viewer.classList.remove('open'); viewer.inert = true; viewer.setAttribute('aria-hidden', 'true'); roomBtn.setAttribute('aria-expanded', 'false');
+  document.documentElement.style.overflow = ''; roomBtn.focus({preventScroll:true});
+}
+roomBtn.addEventListener('click', () => openViewer(st.room ? ROOMS.indexOf(st.room) : 0));
+vTrack.addEventListener('scroll', () => requestAnimationFrame(() => showInfo(Math.round(vTrack.scrollLeft / vTrack.clientWidth))), {passive:true});
+$('#vPrev').addEventListener('click', () => goTo(vi - 1)); $('#vNext').addEventListener('click', () => goTo(vi + 1));
+vThumbs.addEventListener('click', e => { const b = e.target.closest('[data-v]'); if (b) goTo(+b.dataset.v); });
+$('#vPick').addEventListener('click', () => {
+  chooseRoom(vi); closeViewer(); toast(`${ROOMS[vi].name} selected`);
+  if (!st.co) setTimeout(() => dateBtn.click(), RM ? 0 : 380);
+});
+viewer.addEventListener('click', e => { if (e.target.closest('[data-vclose]')) closeViewer(); });
+viewer.addEventListener('keydown', e => {
+  if (e.key === 'Escape') { e.stopPropagation(); closeViewer(); }
+  else if (e.key === 'ArrowRight') { e.preventDefault(); goTo(vi + 1); } else if (e.key === 'ArrowLeft') { e.preventDefault(); goTo(vi - 1); }
+  else if (e.key === 'Tab') { const f = $$('button', viewer).filter(b => !b.disabled && b.offsetParent), a = f[0], z = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === a) { e.preventDefault(); z.focus(); } else if (!e.shiftKey && document.activeElement === z) { e.preventDefault(); a.focus(); } }
+});
+// mouse drag to swipe on desktop (touch uses native scroll-snap)
+let vd = null;
+vTrack.addEventListener('pointerdown', e => { if (e.pointerType === 'mouse') vd = {x:e.clientX, l:vTrack.scrollLeft, i:vi, moved:false}; });
+addEventListener('pointermove', e => { if (!vd) return; const dx = e.clientX - vd.x; if (Math.abs(dx) > 4) { vd.moved = true; vTrack.classList.add('drag'); vTrack.scrollLeft = vd.l - dx; } });
+addEventListener('pointerup', e => { if (!vd) return; const dx = e.clientX - vd.x, {i, moved} = vd; vd = null; vTrack.classList.remove('drag');
+  if (moved) goTo(Math.abs(dx) > 60 ? i + (dx < 0 ? 1 : -1) : i); });
+addEventListener('resize', () => viewer.classList.contains('open') && goTo(vi, false));
+
+/* ---------- calendar ---------- */
+const dateBtn = $('#dateBtn'), calPop = $('#calPop'), cal = $('#cal');
+const today = new Date(); today.setHours(0, 0, 0, 0);
+let view = new Date(today.getFullYear(), today.getMonth(), 1);
+const fmt = d => d.toLocaleDateString('en-GB', {weekday:'short', day:'numeric', month:'short'});
+const nights = () => st.ci && st.co ? Math.round((st.co - st.ci) / 864e5) : 0;
+function renderCal() {
+  const y = view.getFullYear(), m = view.getMonth(), first = (new Date(y, m, 1).getDay() + 6) % 7, days = new Date(y, m + 1, 0).getDate();
+  const atMin = y === today.getFullYear() && m === today.getMonth();
+  let h = `<div class="cal-h"><button type="button" data-nav="-1" aria-label="Previous month" ${atMin ? 'disabled' : ''}>‹</button><b>${view.toLocaleDateString('en-GB', {month:'long', year:'numeric'})}</b><button type="button" data-nav="1" aria-label="Next month">›</button></div><div class="cal-g">`;
+  h += ['Mo','Tu','We','Th','Fr','Sa','Su'].map(d => `<span class="dw">${d}</span>`).join('') + '<span></span>'.repeat(first);
+  for (let d = 1; d <= days; d++) {
+    const dt = new Date(y, m, d), t = +dt; let c = '';
+    if (st.ci && t === +st.ci) c = 'ci'; else if (st.co && t === +st.co) c = 'co'; else if (st.ci && st.co && t > st.ci && t < st.co) c = 'in';
+    h += `<button type="button" class="${c}" data-d="${t}" ${dt < today ? 'disabled' : ''} aria-label="${dt.toDateString()}" aria-pressed="${!!c && c !== 'in'}">${d}</button>`;
+  }
+  h += `</div><div class="cal-f"><span>${!st.ci ? 'Pick your check-in day' : !st.co ? 'Now pick check-out' : nights() + (nights() > 1 ? ' nights' : ' night')}</span>${st.ci ? '<button type="button" data-clear>Clear</button>' : ''}</div>`;
+  cal.innerHTML = h;
+}
+cal.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.nav) { view.setMonth(view.getMonth() + +b.dataset.nav); renderCal(); return; }
+  if ('clear' in b.dataset) { st.ci = st.co = null; renderCal(); update(); return; }
+  const d = new Date(+b.dataset.d);
+  if (!st.ci || st.co || d <= st.ci) { st.ci = d; st.co = null; } else { st.co = d; }
+  renderCal(); update();
+  if (st.co) { $('#fDates').classList.remove('err'); setTimeout(() => { pop(dateBtn, calPop, false); dateBtn.focus(); }, 260); }
+  else { const nb = cal.querySelector(`[data-d="${+d}"]`); nb && nb.focus(); }
+});
+dateBtn.addEventListener('click', () => { const o = !calPop.classList.contains('open'); if (o) { renderCal(); } pop(dateBtn, calPop, o); if (o) (cal.querySelector('.ci,button[data-d]:not(:disabled)') || cal).focus(); });
+
+/* ---------- guests + summary ---------- */
+const gMinus = $('#gMinus'), gPlus = $('#gPlus');
+function setG(n) { st.guests = Math.min(6, Math.max(1, n)); $('#gVal').textContent = st.guests; gMinus.disabled = st.guests === 1; gPlus.disabled = st.guests === 6; }
+gMinus.addEventListener('click', () => setG(st.guests - 1)); gPlus.addEventListener('click', () => setG(st.guests + 1)); setG(2);
+function update() {
+  $('#dateVal').textContent = st.ci ? (st.co ? `${fmt(st.ci)} → ${fmt(st.co)}` : `${fmt(st.ci)} → ?`) : 'Add dates';
+  const n = nights(), s = $('#sum');
+  s.firstElementChild.innerHTML = st.room && n ? `${n} ${n > 1 ? 'nights' : 'night'} × ${naira(st.room.price)} = <b>${naira(n * st.room.price)}</b>` : st.room ? `<b>${naira(st.room.price)}</b> a night · add your dates` : 'Pick a room and dates to see your total';
+}
+$('#waBtn').addEventListener('click', () => {
+  const miss = [!st.room && '#fRoom', !(st.ci && st.co) && '#fDates'].filter(Boolean);
+  if (miss.length) {
+    miss.forEach(s => { const f = $(s); f.classList.remove('err'); void f.offsetWidth; f.classList.add('err'); });
+    toast(!st.room ? 'Choose a room first' : 'Add your check-in and check-out dates', '!');
+    $(miss[0] + ' .fbtn').click(); return;
+  }
+  const n = nights();
+  const msg = `Hello Jiss Apartments, I'd like to book the ${st.room.name} from ${fmt(st.ci)} to ${fmt(st.co)} (${n} night${n > 1 ? 's' : ''}) for ${st.guests} guest${st.guests > 1 ? 's' : ''}. That's ${naira(n * st.room.price)} at your rate. Is it available?`;
+  const url = `https://wa.me/${WA}?text=${encodeURIComponent(msg)}`, w = window.open(url, '_blank');
+  if (w) w.opener = null; else location.href = url;
+  toast('Opening WhatsApp with your booking details');
+});
+$$('[data-focus-book]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); scrollTo({top:0, behavior:RM ? 'auto' : 'smooth'}); setTimeout(() => roomBtn.focus({preventScroll:true}), RM ? 0 : 500); }));
+
+/* ---------- rooms rail ---------- */
+const rail = $('#rail');
+rail.innerHTML = ROOMS.map((r, i) => `<article class="room"><figure><img src="img/${r.img}.webp" width="${r.w}" height="${r.h}" loading="lazy" decoding="async" alt="${r.name} at Jiss" draggable="false">${r.tag ? `<span class="tag">${r.tag}</span>` : ''}</figure>
+<div class="b"><h3>${r.name}</h3><p class="meta">${r.meta}</p><div class="row"><p class="price">${naira(r.price)} <small>/ night</small></p><button type="button" class="btn sm dark" data-pick="${i}" aria-label="Book the ${r.name}">Book<span class="dock"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 8h10M9 4l4 4-4 4"/></svg></span></button></div></div></article>`).join('');
+rail.addEventListener('click', e => {
+  const fig = e.target.closest('.room figure'); if (fig && !moved) { openViewer([...rail.children].indexOf(fig.closest('.room'))); return; }
+  const b = e.target.closest('[data-pick]'); if (!b || moved) return;
+  chooseRoom(+b.dataset.pick); toast(`${ROOMS[+b.dataset.pick].name} selected. Now add your dates`);
+  scrollTo({top:0, behavior:RM ? 'auto' : 'smooth'}); setTimeout(() => { if (!st.co) dateBtn.click(); }, RM ? 0 : 650);
+});
+let down = false, sx = 0, sl = 0, moved = false;
+const cardW = () => rail.firstElementChild.offsetWidth + parseFloat(getComputedStyle(rail).columnGap);
+rail.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; down = true; moved = false; sx = e.clientX; sl = rail.scrollLeft; });
+addEventListener('pointermove', e => { if (!down) return; const dx = e.clientX - sx; if (Math.abs(dx) > 5 && !moved) { moved = true; rail.classList.add('drag'); } if (moved) rail.scrollLeft = sl - dx; });
+addEventListener('pointerup', () => { if (!down) return; down = false; if (moved) { rail.classList.remove('drag'); const w = cardW(); rail.scrollTo({left:Math.round(rail.scrollLeft / w) * w, behavior:'smooth'}); setTimeout(() => moved = false, 50); } });
+const step = d => rail.scrollBy({left:d * cardW() * (innerWidth > 760 ? 2 : 1), behavior:RM ? 'auto' : 'smooth'});
+$('#prev').addEventListener('click', () => step(-1)); $('#next').addEventListener('click', () => step(1));
+function railBtns() { $('#prev').disabled = rail.scrollLeft < 8; $('#next').disabled = rail.scrollLeft > rail.scrollWidth - rail.clientWidth - 8; }
+rail.addEventListener('scroll', () => requestAnimationFrame(railBtns), {passive:true}); railBtns();
+
+/* ---------- shuttle route ---------- */
+const route = $('#route'), rp = $('#routePath'), car = $('#car'), len = rp.getTotalLength();
+route.style.setProperty('--len', len);
+$('#shuttleBtn').href = `https://wa.me/${WA}?text=${encodeURIComponent("Hello Jiss Apartments, I'd like an airport pickup from Port Harcourt International Airport. My flight is ___, landing on ___ at ___.")}`;
+function drawRoute() {
+  const r = route.getBoundingClientRect(); let k = RM ? 1 : Math.min(1, Math.max(0, (innerHeight - r.top) / (innerHeight * .55 + r.height * .6)));
+  route.style.setProperty('--off', len * (1 - k));
+  const L = len * k, p = rp.getPointAtLength(L), a = rp.getPointAtLength(Math.max(0, L - 4)), b = rp.getPointAtLength(Math.min(len, L + 4));
+  car.setAttribute('transform', `translate(${p.x} ${p.y}) rotate(${Math.atan2(b.y - a.y, b.x - a.x) * 57.3 + 90}) scale(1.45)`); car.style.opacity = k > .02 && k < .99 ? 1 : 0;
+}
+drawRoute();
+
+/* ---------- reviews ---------- */
+const slides = $$('.slide'), dots = $$('.dots button'), quote = $('#quote'); let si = 0, sTimer;
+function showSlide(i) { si = i; slides.forEach((s, j) => s.classList.toggle('on', j === i)); dots.forEach((d, j) => { d.setAttribute('aria-current', j === i); const n = d.firstElementChild; n.replaceWith(n.cloneNode()); }); queue(); }
+function queue() { clearTimeout(sTimer); if (!RM && !quote.classList.contains('paused')) sTimer = setTimeout(() => showSlide((si + 1) % slides.length), 7000); }
+dots.forEach((d, i) => d.addEventListener('click', () => showSlide(i)));
+quote.addEventListener('pointerenter', () => { quote.classList.add('paused'); clearTimeout(sTimer); });
+quote.addEventListener('pointerleave', () => { quote.classList.remove('paused'); queue(); });
+new IntersectionObserver(([e]) => e.isIntersecting ? queue() : clearTimeout(sTimer)).observe(quote);
+
+/* ---------- accordion + map ---------- */
+$('#acc').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const it = b.parentElement, o = !it.classList.contains('open'); it.classList.toggle('open', o); b.setAttribute('aria-expanded', o); });
+$('#mapBtn').addEventListener('click', () => {
+  const f = document.createElement('iframe'); f.title = 'Map to Jiss Apartments & Hotel'; f.loading = 'lazy'; f.referrerPolicy = 'no-referrer-when-downgrade';
+  f.src = 'https://maps.google.com/maps?q=Jiss%20Apartments%20%26%20Hotel%2C%20Radio%20Estate%2C%20Port%20Harcourt&z=15&output=embed';
+  const m = $('#map'); m.replaceChildren(f);
+});
+
+/* ---------- day / evening ---------- */
+const seg = $('.seg'), pill = $('.pill', seg), segB = $$('button', seg);
+let night = 0, nightTarget = 0;
+function placePill() { const b = segB[nightTarget]; pill.style.width = b.offsetWidth + 'px'; pill.style.transform = `translateX(${b.offsetLeft - 4}px)`; }
+segB.forEach(b => b.addEventListener('click', () => { nightTarget = +b.dataset.mode; segB.forEach(x => x.setAttribute('aria-pressed', x === b)); placePill(); kick(); }));
+document.fonts && document.fonts.ready.then(placePill); placePill();
+
+/* ---------- WebGL pool ---------- */
+const cv = $('#water'); let gl, prog, U = {}, running = false, visible = true, t0 = performance.now(), scale = 1, kick = () => {};
+const rip = new Float32Array(24); let ri = 0;
+const P = {x:0, y:0, tx:0, ty:0};
+const H = -.06, L = 1.05, W = 1.9;
+function camera() {
+  const w = cv.clientWidth, h = cv.clientHeight, asp = w / h, mob = asp < 1;
+  const a = (mob ? .26 : .62) + P.x * .08, R = mob ? 6.2 : 4.6, Y = (mob ? 4.6 : 2.75) - P.y * .12;
+  const ro = [Math.sin(a) * R, Y, Math.cos(a) * R - .3];
+  const ta = mob ? [.1, -1.25, .7] : [-.95 * Math.min(1, Math.max(0, asp - 1.1)) , -.45, -.35];
+  return {ro, ta, asp, f: mob ? 1.05 : 1.75};
+}
+const nrm = v => { const l = Math.hypot(...v); return v.map(x => x / l); }, cross = (a, b) => [a[1]*b[2]-a[2]*b[1], a[2]*b[0]-a[0]*b[2], a[0]*b[1]-a[1]*b[0]];
+function pickWater(cx, cy) {
+  const r = cv.getBoundingClientRect(), {ro, ta, f} = camera();
+  const u = (cx - r.left - r.width / 2) / r.height, v = (r.height / 2 - (cy - r.top)) / r.height;
+  const ww = nrm(ta.map((x, i) => x - ro[i])), uu = nrm(cross(ww, [0, 1, 0])), vv = cross(uu, ww);
+  const rd = nrm([0, 1, 2].map(i => u * uu[i] + v * vv[i] + f * ww[i]));
+  if (rd[1] >= 0) return null; const t = (H - ro[1]) / rd[1], x = ro[0] + rd[0] * t, z = ro[2] + rd[2] * t;
+  return Math.abs(x) < L && Math.abs(z) < W ? [x, z] : null;
+}
+function addRipple(x, z, s) { rip.set([x, z, now(), s], ri * 4); ri = (ri + 1) % 6; }
+const now = () => RM ? 4 : (performance.now() - t0) / 1000;
+let lastMove = 0;
+function hideHint() { const h = $('#hint'); if (h) h.style.opacity = 0; }
+cv.addEventListener('pointermove', e => {
+  const r = cv.getBoundingClientRect(); P.tx = (e.clientX - r.left) / r.width * 2 - 1; P.ty = (e.clientY - r.top) / r.height * 2 - 1;
+  if (e.pointerType === 'mouse' && performance.now() - lastMove > 110) { const p = pickWater(e.clientX, e.clientY); if (p) { addRipple(p[0], p[1], .45); lastMove = performance.now(); } }
+  kick();
+});
+cv.addEventListener('pointerdown', e => { const p = pickWater(e.clientX, e.clientY); if (p) { addRipple(p[0], p[1], 1.5); hideHint(); kick(); } });
+
+function initGL() {
+  gl = cv.getContext('webgl', {antialias:false, alpha:false, powerPreference:'high-performance', preserveDrawingBuffer:false});
+  if (!gl) return false;
+  const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) { console.warn(gl.getShaderInfoLog(s)); return null; } return s; };
+  const vs = sh(gl.VERTEX_SHADER, 'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}'), fs = sh(gl.FRAGMENT_SHADER, $('#fs').textContent);
+  if (!vs || !fs) return false;
+  prog = gl.createProgram(); gl.attachShader(prog, vs); gl.attachShader(prog, fs); gl.linkProgram(prog);
+  if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) return false;
+  gl.useProgram(prog);
+  gl.bindBuffer(gl.ARRAY_BUFFER, gl.createBuffer()); gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 3, -1, -1, 3]), gl.STATIC_DRAW);
+  gl.enableVertexAttribArray(0); gl.vertexAttribPointer(0, 2, gl.FLOAT, false, 0, 0);
+  ['uRes', 'uT', 'uRo', 'uTa', 'uNight', 'uRip', 'uF'].forEach(n => U[n] = gl.getUniformLocation(prog, n));
+  cv.addEventListener('webglcontextlost', e => { e.preventDefault(); running = false; cv.classList.remove('on'); cv.closest('.hero').classList.add('no3d'); });
+  return true;
+}
+function size() {
+  // shortcut: fixed pixel budget (~0.42 MP) upscaled by CSS; raise BUDGET if clients want crisper water on fast GPUs
+  const BUDGET = 420000, cw = cv.clientWidth, ch = cv.clientHeight;
+  const dpr = Math.min(devicePixelRatio || 1, 1.5, Math.sqrt(BUDGET / (cw * ch))) * scale;
+  const w = Math.round(cw * dpr), h = Math.round(ch * dpr);
+  if (cv.width !== w || cv.height !== h) { cv.width = w; cv.height = h; gl.viewport(0, 0, w, h); }
+}
+// one-off GPU timing (readPixels forces a sync); rAF timing lies in throttled/background tabs
+function bench() {
+  const px = new Uint8Array(4), {ro, ta, f} = camera();
+  gl.uniform1f(U.uF, f); gl.uniform2f(U.uRes, cv.width, cv.height); gl.uniform3fv(U.uRo, ro); gl.uniform3fv(U.uTa, ta); gl.uniform4fv(U.uRip, rip);
+  gl.drawArrays(gl.TRIANGLES, 0, 3); gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, px);
+  const t = performance.now(); for (let i = 0; i < 3; i++) { gl.drawArrays(gl.TRIANGLES, 0, 3); gl.readPixels(0, 0, 1, 1, gl.RGBA, gl.UNSIGNED_BYTE, px); }
+  const ms = (performance.now() - t) / 3;
+  if (ms > 14) { scale = Math.max(.4, Math.sqrt(14 / ms)); size(); }
+}
+let lastF = 0, settle = 0;
+function frame(ts) {
+  if (!running) return;
+  if (lastF && ts - lastF < 30) { requestAnimationFrame(frame); return; } // 30 fps cap keeps the GPU free for scrolling
+  lastF = ts;
+  P.x += (P.tx - P.x) * .04; P.y += (P.ty - P.y) * .04;
+  night += (nightTarget - night) * (RM ? 1 : .06);
+  const {ro, ta, f} = camera();
+  gl.uniform1f(U.uF, f); gl.uniform2f(U.uRes, cv.width, cv.height); gl.uniform1f(U.uT, now()); gl.uniform3fv(U.uRo, ro); gl.uniform3fv(U.uTa, ta);
+  gl.uniform1f(U.uNight, night); gl.uniform4fv(U.uRip, rip);
+  gl.drawArrays(gl.TRIANGLES, 0, 3);
+  if (RM) { if (Math.abs(nightTarget - night) < .001 && ++settle > 2) { running = false; return; } }
+  requestAnimationFrame(frame);
+}
+function start() { if (running || !visible || document.hidden) return; running = true; lastF = 0; settle = 0; requestAnimationFrame(frame); }
+kick = () => { if (gl) start(); };
+function boot() {
+  if (!initGL()) { cv.closest('.hero').classList.add('no3d'); return; } // poster stays as the fallback
+  size(); bench(); start(); requestAnimationFrame(() => cv.classList.add('on'));
+  new ResizeObserver(() => { size(); kick(); placePill(); }).observe(cv);
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; visible ? start() : (running = false); }).observe(cv);
+  document.addEventListener('visibilitychange', () => document.hidden ? (running = false) : start());
+}
+// start the 3D after first paint so text and booking bar win the race
+const idle = window.requestIdleCallback || (f => setTimeout(f, 200));
+addEventListener('load', () => { idle(boot, {timeout:1200}); if (getComputedStyle(menuBtn).display !== 'none') $('.dimg').loading = 'eager'; }); // warm the drawer photo on phones so it doesn't pop in
+})();
+</script>
+</body>
+</html>
