@@ -87,7 +87,7 @@ section{scroll-margin-top:80px}
 /* ---------- booking bar ---------- */
 .book{margin-top:clamp(1.75rem,4vw,2.75rem);display:grid;grid-template-columns:1.35fr 1.35fr .8fr auto;gap:6px;padding:6px;border-radius:28px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);backdrop-filter:blur(22px) saturate(1.5);-webkit-backdrop-filter:blur(22px) saturate(1.5);box-shadow:0 30px 60px -30px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.18);max-width:980px}
 .field{position:relative}
-.fbtn{width:100%;height:64px;border-radius:22px;padding:0 1.1rem;text-align:left;display:flex;flex-direction:column;justify-content:center;transition:background .25s;color:#fff}
+.fbtn{position:relative;width:100%;height:64px;border-radius:22px;padding:0 1.1rem;text-align:left;display:flex;flex-direction:column;justify-content:center;transition:background .25s;color:#fff}
 .fbtn small{font-size:var(--t4);letter-spacing:.12em;text-transform:uppercase;opacity:.65}
 .fbtn span{font-size:var(--t3);font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 @media(hover:hover){.fbtn:hover{background:rgba(255,255,255,.1)}}
@@ -346,6 +346,10 @@ section{scroll-margin-top:80px}
   .cal{width:100%}
   .cal-g button{height:44px}
   .toasts{bottom:calc(max(16px,env(safe-area-inset-bottom)) + 72px)}
+  .fbtn .thumb{width:40px;height:40px;margin-top:-20px;border-radius:12px}.fbtn.has-img{padding-right:60px}
+  .step{gap:8px}.step button{width:40px;height:40px}
+  .book .btn.wa{--bg:#1f9d55;--fg:#fff;height:58px;margin-top:4px;border-radius:18px;padding:0 1.25rem;justify-content:center;flex-direction:row-reverse;gap:.65rem;font-weight:600;box-shadow:0 12px 28px -12px rgba(31,157,85,.7),inset 0 1px 0 rgba(255,255,255,.25)}
+  .book .btn.wa .dock{width:24px;height:24px;background:none;border-radius:0}.book .btn.wa .dock svg{width:22px;height:22px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
